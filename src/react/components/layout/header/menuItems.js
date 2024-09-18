@@ -92,18 +92,18 @@ export const headerMenuItems = [
       { text: 'Single Career', link: '/career/frontend-developer' },
     ],
   },
-  {
-    // text: 'Portfolio',
-    // link: 'portfolio',
-    // dropdownMenu: [
-    //   { text: 'Portfolio', link: '/portfolio' },
-    //   { text: 'Portfolio Masonry', link: '/portfolio-masonry' },
-    //   { text: 'Portfolio Details', link: '/portfolio/online-bookstore' },
-    // ],
-  },
+  // {
+  //   text: 'Portfolio',
+  //   link: 'portfolio',
+  //   dropdownMenu: [
+  //     { text: 'Portfolio', link: '/portfolio' },
+  //     { text: 'Portfolio Masonry', link: '/portfolio-masonry' },
+  //     { text: 'Portfolio Details', link: '/portfolio/online-bookstore' },
+  //   ],
+  // },
   {
     text: 'Resources',
-    link: 'Resources',
+    link: 'blog',
     dropdownMenu: [
       { text: 'Blog', link: '/blog' },
       {

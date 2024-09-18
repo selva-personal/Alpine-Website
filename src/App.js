@@ -22,7 +22,7 @@ function App() {
   return (
     // Wrap the app with ModalProvider
     <ModalProvider>
-      <Router basename='alpineprohealth'>
+      <Router  >
         <Header headerPrimary={true} />
         <Routes>
           <Route path='/' element={<HomeOne />} />
