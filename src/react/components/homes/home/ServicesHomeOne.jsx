@@ -4,7 +4,6 @@ import Button from '../../Button';
 import { Service } from '../../Service';
 
 const ServicesSection = () => {
-  console.log(typeof(servicesData),"asd");
   
   return (
     <section id="services-one" className="scroll-mt-28  py-24">

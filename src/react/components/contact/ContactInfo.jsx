@@ -4,9 +4,9 @@ import { FaMapMarkedAlt } from 'react-icons/fa';
 
 const ContactInfo = () => {
   const contactData = {
-    contactPhone: '+92 666 888 0000',
-    contactEmail: 'needhelp@company.com',
-    contactAddress: '66 Road Broklyn Street, 600 New York, USA',
+    contactPhone: '+91 8519899754',
+    contactEmail: 'info@alpineprohealth.com',
+    contactAddress: '97, 98, 1st floor, Jawaharlal Nehru Rd Ashok Nagar, Kasi Estate, West Jafferkhanpet, Chennai, Tamil Nadu, 600083',
   };
 
   const socialLinks = [
@@ -16,11 +16,11 @@ const ContactInfo = () => {
     },
     {
       href: '',
-      name: 'facebook',
+      name: 'instagram',
     },
     {
       href: '',
-      name: 'twitter',
+      name: 'facebook',
     },
   ];
 

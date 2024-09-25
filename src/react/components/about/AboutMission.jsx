@@ -8,7 +8,7 @@ const AboutMission = () => {
       <div className="container">
         <Title
           subTitle="Our Mission and Vision"
-          title="Empowering Businesses through Tech Excellence and Global Innovation."
+          title="Accurate Coding and Compliance to Precision for the Optimization of Healthcare."
           primary={true}
         />
 

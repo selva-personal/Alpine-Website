@@ -17,7 +17,7 @@ const AboutPage = () => {
 
   return (
     <>
-      <Breadcrumb title="About Company" />
+      <Breadcrumb title="About Alpine" />
       <AboutCompany />
       <AboutCounter />
       <AboutMission />

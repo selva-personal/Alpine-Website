@@ -1,5 +1,5 @@
 import React from 'react';
-import Logo from '../../public/assets/logo_9.png'; // Adjust the path if necessary
+import Logo from '../../public/assets/logo_14.png'; 
 
 const Loader = () => {
   return (

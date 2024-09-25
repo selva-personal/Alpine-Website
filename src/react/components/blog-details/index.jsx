@@ -4,14 +4,14 @@
 import { useEffect, useState } from 'react';
 import { notFound } from 'next/navigation';
 
-import { Breadcrumb } from '@/components/common/Breadcrumb';
-import Reveal from '@/components/common/ScrollAnimation';
-import Loader from '@/components/common/Loader';
+import { Breadcrumb } from '../../components/common/Breadcrumb';
+import Reveal from '../../components/common/ScrollAnimation';
+import Loader from '../../components/common/Loader';
 
 import { BiSearch } from 'react-icons/bi';
 
-import { blogData } from '@/data/blogData';
-import useLoader from '@/hooks/useLoader';
+import { blogData } from '../../data/blogData';
+import useLoader from '../../hooks/useLoader';
 
 import BlogDetail from './BlogDetail';
 import BlogCategories from './BlogCategories';

@@ -1,4 +1,4 @@
-import HomeTwo from '@/components/homes/home-two';
+import HomeTwo from '../../../components/homes/home-two';
 
 const HomeV2 = () => {
   return (

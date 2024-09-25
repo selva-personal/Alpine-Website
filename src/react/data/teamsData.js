@@ -1,24 +1,24 @@
-import ManagementTeamImg from '@/public/assets/images/team/management-team.jpg';
-import WebTeamImg from '@/public/assets/images/team/web-team.jpg';
-import GameTeamImg from '@/public/assets/images/team/game-team.jpg';
-import SqaTeamImg from '@/public/assets/images/team/sqa-team.jpg';
-import HrTeamImg from '@/public/assets/images/team/hr-team.jpg';
-import BusinessTeamImg from '@/public/assets/images/team/business-team.jpg';
+import ManagementTeamImg from '../public/assets/images/team/management-team.jpg';
+import WebTeamImg from '../public/assets/images/team/web-team.jpg';
+import GameTeamImg from '../public/assets/images/team/game-team.jpg';
+import SqaTeamImg from '../public/assets/images/team/sqa-team.jpg';
+import HrTeamImg from '../public/assets/images/team/hr-team.jpg';
+import BusinessTeamImg from '../public/assets/images/team/business-team.jpg';
 
-import MemberImg1 from '@/public/assets/images/team/member-1.jpg';
-import MemberImg2 from '@/public/assets/images/team/member-2.jpg';
-import MemberImg3 from '@/public/assets/images/team/member-3.jpg';
-import MemberImg4 from '@/public/assets/images/team/member-4.jpg';
-import MemberImg5 from '@/public/assets/images/team/member-5.jpg';
-import MemberImg6 from '@/public/assets/images/team/member-6.jpg';
-import MemberImg7 from '@/public/assets/images/team/member-7.jpg';
-import MemberImg8 from '@/public/assets/images/team/member-8.jpg';
-import MemberImg9 from '@/public/assets/images/team/member-9.jpg';
-import MemberImg10 from '@/public/assets/images/team/member-10.jpg';
-import MemberImg11 from '@/public/assets/images/team/member-11.jpg';
-import MemberImg12 from '@/public/assets/images/team/member-12.jpg';
-import MemberImg13 from '@/public/assets/images/team/member-13.jpg';
-import MemberImg14 from '@/public/assets/images/team/member-14.jpg';
+import MemberImg1 from '../public/assets/images/team/member-1.jpg';
+import MemberImg2 from '../public/assets/images/team/member-2.jpg';
+import MemberImg3 from '../public/assets/images/team/member-3.jpg';
+import MemberImg4 from '../public/assets/images/team/member-4.jpg';
+import MemberImg5 from '../public/assets/images/team/member-5.jpg';
+import MemberImg6 from '../public/assets/images/team/member-6.jpg';
+import MemberImg7 from '../public/assets/images/team/member-7.jpg';
+import MemberImg8 from '../public/assets/images/team/member-8.jpg';
+import MemberImg9 from '../public/assets/images/team/member-9.jpg';
+import MemberImg10 from '../public/assets/images/team/member-10.jpg';
+import MemberImg11 from '../public/assets/images/team/member-11.jpg';
+import MemberImg12 from '../public/assets/images/team/member-12.jpg';
+import MemberImg13 from '../public/assets/images/team/member-13.jpg';
+import MemberImg14 from '../public/assets/images/team/member-14.jpg';
 
 export const teamsData = [
   {

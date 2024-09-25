@@ -68,7 +68,6 @@ const SingleService = ({ singleServiceName }) => {
   // if (!currentService) {
   //   return notFound();
   // }
-  console.log(typeof(servicesData),"asd");
   
   return (
     <div>

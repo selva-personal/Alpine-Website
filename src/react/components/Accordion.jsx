@@ -9,7 +9,7 @@ const Accordion = ({ item, toggle, open, withTag }) => {
       {/* Header section of the accordion */}
       <div
         className={twMerge(
-          'flex items-center justify-between cursor-pointer hover:text-primary transition-colors  pb-1 hover:opacity-100 gap-6',
+          'flex items-center justify-between cursor-pointer  hover:text-primary transition-colors  pb-1 hover:opacity-100 gap-6',
           open ? 'text-primary opacity-100' : 'opacity-70'
         )}
         onClick={toggle}
@@ -30,13 +30,13 @@ const Accordion = ({ item, toggle, open, withTag }) => {
         {/* Description text */}
         {withTag ? (
           <p
-            className="lg:text-lg max-w-[980px] pt-3 text-justify"
+            className="lg:text-lg max-w-[980px] pt-3 "
             dangerouslySetInnerHTML={{
               __html: item?.description,
             }}
           ></p>
         ) : (
-          <p className="lg:text-lg max-w-[980px] pt-3 text-justify">{item?.description}</p>
+          <p className="lg:text-lg max-w-[980px] pt-3 ">{item?.description}</p>
         )}
       </Collapse>
     </Reveal>

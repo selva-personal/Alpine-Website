@@ -1,7 +1,7 @@
-import Button from '@/components/Button';
-import { Service } from '@/components/Service';
-import Title from '@/components/common/Title';
-import { servicesData } from '@/data/serviceData';
+import Button from '../../../components/Button';
+import { Service } from '../../../components/Service';
+import Title from '../../../components/common/Title';
+import { servicesData } from '../../../data/serviceData';
 
 const ServicesHomeTwo = () => {
   return (

@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { BiChevronRight } from 'react-icons/bi';
-import Reveal from '../..//components/common/ScrollAnimation'; // Ensure this path is correct
-import { blogData } from '../../data/blogData'; // Ensure this path is correct
+import Reveal from '../../components/common/ScrollAnimation';
+import { blogData } from '../../data/blogData';
 
 const BlogCategories = () => {
   return (

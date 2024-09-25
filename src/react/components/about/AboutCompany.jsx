@@ -13,7 +13,7 @@ const AboutCompany = () => {
   return (
     <div className="py-20">
       <div className="container">
-        <Title subTitle="Our Journey" title="About TechWizard" primary={true} />
+        <Title subTitle="Our Journey" title="About Alpine Pro Health" primary={true} />
         <div className="grid md:grid-cols-2 lg:gap-16 gap-10 items-center">
           {/* ABOUT IMAGE SIDE */}
           <Reveal from={200}>
@@ -35,8 +35,8 @@ const AboutCompany = () => {
                 </Reveal>
               ))}
               <div className="flex items-center gap-3 w-fit py-4 px-6 bg-primary absolute bottom-5 left-1/2 -translate-x-1/2 text-gray-100 rounded-md">
-                <h2 className="text-6xl font-bold">6</h2>
-                <p className="text-2xl">Years Of Journey</p>
+                {/* <h2 className="text-6xl font-bold">6</h2> */}
+                <p className="text-1xl">Begin Your Journey With Us!</p>
               </div>
             </div>
           </Reveal>
@@ -60,8 +60,8 @@ const AboutCompany = () => {
                       <point.icon />
                     </span>
                     <div>
-                      <h5 className="text-2xl font-medium">{point.title}</h5>
-                      <p className="text-lg text-gray-600 text-justify">{point.description}</p>
+                      <h5 className="text-1xl" style={{fontSize:"22px" ,color:"rgb(247 147 61)"}}>{point.title}</h5>
+                      <p className="text-lg text-gray-600">{point.description}</p>
                     </div>
                   </div>
                 ))}

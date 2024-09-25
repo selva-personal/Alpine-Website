@@ -1,18 +1,20 @@
 import gameImage from '../public/assets/images/home/game-development.jpg';
 import websiteImage from '../public/assets/images/home/web-dev.jpg';
 import softwareImage from '../public/assets/images/home/software-dev1.jpg';
+import serviceVideo from '../public/assets/images/home/service_Vid.webm';
 import appImage from '../public/assets/images/home/app-dev.jpg';
 import aiImage from '../public/assets/videos/ai-dev.jpg';
 
 export const heroSliderData = [
-  {
-    sliderId: 101,
-    sliderImage: softwareImage,
-    sliderTag: 'Solutions, Simplified through insights',
-    sliderTitle: 'Optimize Care with Precision Coding',
-    sliderDescription:
-      'Enhancing Healthcare Accuracy and Efficiency with Advanced Medical Coding Solutions (or) Healthcare provides the most ideal medical coding solutions across the globe.',
-  },
+ {
+  sliderId: 101,
+  // sliderImage: softwareImage,
+  sliderVideo: serviceVideo,  // Import video file correctly
+  sliderTag: 'Solutions, Simplified through insights',
+  sliderTitle: 'Optimize Care with Precision Coding',
+  sliderDescription:
+    'Enhancing Healthcare Accuracy and Efficiency...',
+},
   /*
   {
     sliderId: 102,

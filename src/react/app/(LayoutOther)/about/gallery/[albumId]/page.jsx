@@ -1,4 +1,4 @@
-import SingleAlbum from '@/components/single-album';
+import SingleAlbum from '../../../../../components/single-album';
 
 const SingleAlbumPage = ({ params }) => {
   const { albumId } = params;

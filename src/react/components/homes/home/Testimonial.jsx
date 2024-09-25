@@ -1,6 +1,5 @@
-
-import { BiSolidQuoteAltLeft } from 'react-icons/bi';
-import SocialButton from '../../SocialButton';
+import { BiSolidQuoteAltLeft } from "react-icons/bi";
+import SocialButton from "../../SocialButton";
 
 const Testimonial = ({ testimonial }) => {
   return (
@@ -15,19 +14,22 @@ const Testimonial = ({ testimonial }) => {
       <div className="flex flex-col items-center text-center p-6 ">
         {/* Testimonial Image */}
         <img
-  src={testimonial?.testimonialImage}
-  alt={testimonial?.testimonialName}
-  width="130"
-  height="130"
-  className="rounded-full sm:w-fit w-20 max-w-[100px] min-h-[100px] object-cover"
-/>
+          src={testimonial?.testimonialImage}
+          alt={testimonial?.testimonialName}
+          width="130"
+          height="130"
+          className="rounded-full sm:w-fit w-20 max-w-[100px] min-h-[100px] object-cover"
+        />
 
         {/* Testimonial Name */}
-        <h4 className="text-[32px] font-medium mt-2">{testimonial?.testimonialName}</h4>
+        <h4 className="text-[32px] font-medium mt-2">
+          {testimonial?.testimonialName}
+        </h4>
 
         {/* Testimonial Designation */}
         <h5 className="md:text-2xl text-xl mt-2 mb-1 capitalize">
-          {testimonial?.testimonialDesignation} - {testimonial?.testimonialCompanyName}
+          {testimonial?.testimonialDesignation} -{" "}
+          {testimonial?.testimonialCompanyName}
         </h5>
 
         {/* Testimonial Description */}

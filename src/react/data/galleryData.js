@@ -1,19 +1,19 @@
-import OfficeImg1 from '@/public/assets/images/gallery/office-1.jpg';
-import OfficeImg2 from '@/public/assets/images/gallery/office-2.jpg';
-import OfficeImg3 from '@/public/assets/images/gallery/office-3.jpg';
-import OfficeImg4 from '@/public/assets/images/gallery/office-4.jpg';
-import OfficeImg5 from '@/public/assets/images/gallery/office-5.jpg';
-import TourImg1 from '@/public/assets/images/gallery/tour-1.jpg';
-import TourImg2 from '@/public/assets/images/gallery/tour-2.jpg';
-import TourImg3 from '@/public/assets/images/gallery/tour-3.jpg';
-import TourImg4 from '@/public/assets/images/gallery/tour-4.jpg';
-import TourImg5 from '@/public/assets/images/gallery/tour-5.jpg';
-import EventImg1 from '@/public/assets/images/gallery/event-1.jpg';
-import EventImg2 from '@/public/assets/images/gallery/event-2.jpg';
-import MomentImg1 from '@/public/assets/images/gallery/moments-1.jpg';
-import MomentImg2 from '@/public/assets/images/gallery/moments-2.jpg';
-import MomentImg3 from '@/public/assets/images/gallery/moments-3.jpg';
-import FoodImg1 from '@/public/assets/images/gallery/food-1.jpg';
+import OfficeImg1 from '../public/assets/images/gallery/office-1.jpg';
+import OfficeImg2 from '../public/assets/images/gallery/office-2.jpg';
+import OfficeImg3 from '../public/assets/images/gallery/office-3.jpg';
+import OfficeImg4 from '../public/assets/images/gallery/office-4.jpg';
+import OfficeImg5 from '../public/assets/images/gallery/office-5.jpg';
+import TourImg1 from '../public/assets/images/gallery/tour-1.jpg';
+import TourImg2 from '../public/assets/images/gallery/tour-2.jpg';
+import TourImg3 from '../public/assets/images/gallery/tour-3.jpg';
+import TourImg4 from '../public/assets/images/gallery/tour-4.jpg';
+import TourImg5 from '../public/assets/images/gallery/tour-5.jpg';
+import EventImg1 from '../public/assets/images/gallery/event-1.jpg';
+import EventImg2 from '../public/assets/images/gallery/event-2.jpg';
+import MomentImg1 from '../public/assets/images/gallery/moments-1.jpg';
+import MomentImg2 from '../public/assets/images/gallery/moments-2.jpg';
+import MomentImg3 from '../public/assets/images/gallery/moments-3.jpg';
+import FoodImg1 from '../public/assets/images/gallery/food-1.jpg';
 
 export const galleryData = [
   {

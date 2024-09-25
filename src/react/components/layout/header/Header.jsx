@@ -6,20 +6,25 @@ import { MdClose } from 'react-icons/md';
 import NavBar from '../../layout/header/NavBar';
 import { twMerge } from 'tailwind-merge';
 import { HiOutlineMenuAlt3 } from 'react-icons/hi';
+import useScroll from '../../../hooks/useScroll';
 import useSticky from '../../../hooks/useSticky';
-import Logo from '../../../public/assets/logo_9.png';
+import LogoPrimary from '../../../public/assets/logo_15.png';
+import LogoSecondary from '../../../public/assets/logo_14.png';
 
 const Header = ({ headerPrimary }) => {
   const { sticky } = useSticky(150);
   const location = useLocation();
   const [menuOpen, setMenuOpen] = useState(false);
 
+  const isScrolled = useScroll(100);
+  const isHomePage = location.pathname === "/";
+
   return (
     <header className="relative header">
       <div
         className={twMerge(
           'w-full absolute left-0 z-50 page-header',
-          sticky && ' is-sticky',
+          sticky && 'is-sticky',
           !headerPrimary && 'bg-white'
         )}
       >
@@ -31,7 +36,15 @@ const Header = ({ headerPrimary }) => {
         >
           {/*---------------------- LOGO START ----------------------*/}
           <Link to="/" className="w-48 grid place-items-center">
-            <img src={Logo} width={200} height={100} alt="logo" className="rounded-lg" />
+            <img
+              src={isHomePage ? (isScrolled ? LogoPrimary : LogoSecondary) : LogoPrimary}
+              width={200}
+              height={100}
+              alt={isHomePage ? (isScrolled ? 'Primary logo' : 'Secondary logo') : 'Primary logo'}
+              className={twMerge(
+                isHomePage && isScrolled ? 'w-48 mb-3' : 'rounded-lg'
+              )}
+            />
           </Link>
           {/*---------------------- LOGO END ----------------------*/}
 

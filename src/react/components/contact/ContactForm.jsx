@@ -1,31 +1,101 @@
-import { useState } from 'react';
-import Input, { Textarea } from '../Input';
-import Select from '../Select';
+import { useState, useEffect } from "react";
+import Input, { Textarea } from "../Input";
+import Select from "../Select";
 
 const ContactForm = () => {
   const defaultOpt = {
-    value: '',
-    label: 'Department',
+    value: "",
+    label: "Department",
   };
 
   const departmentOptions = [
-    { value: 'Support and Service', label: 'Support and Service' },
-    { value: 'Sales', label: 'Sales' },
-    { value: 'Others', label: 'Others' },
+    { value: "Support and Service", label: "Support and Service" },
+    { value: "Product", label: "Product" },
+    { value: "Others", label: "Others" },
   ];
 
-  const [departmentSelect, setDepartmentSelect] = useState('');
+  const [departmentSelect, setDepartmentSelect] = useState("");
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    subject: "",
+    message: "",
+    department: "",
+  });
+
+  /*
+  useEffect(() => {
+    fetch("https://jsonplaceholder.typicode.com/posts/1/comments")
+      .then((response) => response.json())
+      .then((data) => {
+        if (data && data.length > 0) {
+          const firstComment = data[0];
+          setFormData((prevData) => ({
+            ...prevData,
+            name: firstComment.name,
+            email: firstComment.email,
+            subject: firstComment.id,
+            message: firstComment.body,
+          }));
+        }
+      })
+      .catch((error) => console.error("Error fetching data:", error));
+  }, []);
+*/
 
   const sendEmail = (e) => {
     e.preventDefault();
 
-    // ADD YOUR FORM SUBMIT FUNCTIONALIY HERE
+    const url = "https://jsonplaceholder.typicode.com/posts";
+
+    fetch(url, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        title: formData.subject,
+        body: formData.message,
+        userId: formData.email,
+        department: formData.department,
+      }),
+    })
+      .then((response) => response.json())
+      .then((data) => {
+        console.log("Success:", data);
+        setFormData({
+          name: "",
+          email: "",
+          subject: "",
+          message: "",
+          department: "",
+        });
+        setDepartmentSelect("");
+      })
+      .catch((error) => {
+        console.error("Error:", error);
+      });
+  };
+
+  const handleChange = (e) => {
+    const { id, value } = e.target;
+    setFormData((prevData) => ({
+      ...prevData,
+      [id]: value,
+    }));
+  };
+  const handleSelectChange = (e) => {
+    const { value } = e.target;
+    setDepartmentSelect(value);
+    setFormData((prevData) => ({
+      ...prevData,
+      department: value,
+    }));
   };
 
   return (
     <div>
       <div className="space-y-3">
-        {/* TITLE */}
         <h4 className="text-3xl font-medium">SEND A MESSAGE</h4>
         <p className="text-lg text-darkGray">
           Your email address will not be published. Required fields are marked.
@@ -34,7 +104,6 @@ const ContactForm = () => {
 
       <hr className="w-[85px] h-px bg-darkGray mt-5 mb-10" />
 
-      {/* CONTACT FORM */}
       <form className="grid grid-cols-1 w-full" onSubmit={sendEmail}>
         <div className="grid grid-cols-2 gap-6 w-full">
           <Input
@@ -44,6 +113,8 @@ const ContactForm = () => {
             errorMessage="This field is required!"
             classNames="px-5 py-3 w-full"
             required
+            value={formData.name}
+            onChange={handleChange}
           />
           <Input
             id="email"
@@ -52,6 +123,8 @@ const ContactForm = () => {
             errorMessage="This field is required!"
             classNames="px-5 py-3 w-full"
             required
+            value={formData.email}
+            onChange={handleChange}
           />
         </div>
         <Input
@@ -61,6 +134,8 @@ const ContactForm = () => {
           errorMessage="This field is required!"
           classNames="px-5 py-3 w-full"
           required
+          value={formData.subject}
+          onChange={handleChange}
         />
 
         <Select
@@ -68,9 +143,7 @@ const ContactForm = () => {
           options={departmentOptions}
           defaultOption={defaultOpt}
           selectedValue={departmentSelect}
-          onChange={(e) => {
-            setDepartmentSelect(e.target.value);
-          }}
+          onChange={handleSelectChange}
         />
 
         <Textarea
@@ -78,9 +151,10 @@ const ContactForm = () => {
           id="message"
           placeholder="Your Message"
           classNames="px-5 py-3 w-full rounded-md"
+          value={formData.message}
+          onChange={handleChange}
         />
 
-        {/* SUBMIT BUTTON */}
         <button
           type="submit"
           className="btn btn-secondary text-white w-full text-lg tracking-wider rounded-md"

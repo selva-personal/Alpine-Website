@@ -1,13 +1,13 @@
 import 'swiper/css';
-import '@/styles/style.css';
-import '@/styles/custom.css';
+import '../../styles/style.css';
+import '../../styles/custom.css';
 
-import JobApplyModal from '@/components/modals/JobApplyModal';
-import HireModal from '@/components/modals/HireModal';
-import ScrollToTop from '@/components/ScrollToTop';
-import Footer from '@/components/layout/footer/Footer';
-import Header from '@/components/layout/header/Header';
-import { ModalProvider } from '@/context/ModalContext';
+import JobApplyModal from '../../components/modals/JobApplyModal.jsx';
+import HireModal from '../../components/modals/HireModal';
+import ScrollToTop from '../../components/ScrollToTop';
+import Footer from '../../components/layout/footer/Footer';
+import Header from '../../components/layout/header/Header';
+import { ModalProvider } from '../../context/ModalContext';
 
 export const metadata = {
   title: 'ALPINE PRO HEALTH',

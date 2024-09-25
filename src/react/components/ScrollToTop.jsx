@@ -1,7 +1,7 @@
 'use client';
 
 import { FaArrowUpLong } from 'react-icons/fa6';
-import useSticky from '@/hooks/useSticky';
+import useSticky from '../../react/hooks/useSticky';
 import { useEffect } from 'react';
 import { twMerge } from 'tailwind-merge';
 

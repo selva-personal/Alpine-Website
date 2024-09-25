@@ -4,18 +4,18 @@ import ClientImg3 from '../public/assets/images/brands/client-3_3.png';
 import ClientImg4 from '../public/assets/images/brands/client-4_4.png';
 import ClientImg5 from '../public/assets/images/brands/client-5_5.png';
 import ClientImg6 from '../public/assets/images/brands/client-6_6.png';
-import ClientImg7 from '../public/assets/images/brands/client-2_2.png';
+import ClientImg7 from '../public/assets/images/brands/client-8_8.jpeg';
 import ClientImg8 from '../public/assets/images/brands/client-3_3.png';
-import ClientImg9 from '../public/assets/images/brands/client-4_4.png';
+import ClientImg9 from '../public/assets/images/brands/client-2_2.png';
 import ClientImg10 from '../public/assets/images/brands/client-5_5.png';
-import ClientImg11 from '../public/assets/images/brands/client-6_6.png';
-import ClientImg12 from '../public/assets/images/brands/client-7_7_1.png';
+import ClientImg11 from '../public/assets/images/brands/client-4_4.png';
+import ClientImg12 from '../public/assets/images/brands/client-9_9.jpeg';
 
 export const clientsData = [
-  // {
-  //   clientId: 101,
-  //   clientImage: ClientImg1,
-  // },
+  {
+    clientId: 101,
+    clientImage: ClientImg1,
+  },
   {
     clientId: 102,
     clientImage: ClientImg2,
@@ -62,54 +62,54 @@ export const clientsData = [
   },
   {
     clientId: 113,
-    clientImage: ClientImg4,
+    clientImage: ClientImg1,
   },
   {
     clientId: 114,
-    clientImage: ClientImg7,
+    clientImage: ClientImg2,
   },
   {
     clientId: 115,
-    clientImage: ClientImg4,
-  },
-  {
-    clientId: 116,
     clientImage: ClientImg3,
   },
   {
-    clientId: 117,
+    clientId: 116,
     clientImage: ClientImg4,
   },
   {
-    clientId: 118,
+    clientId: 117,
     clientImage: ClientImg5,
   },
   {
-    clientId: 119,
+    clientId: 118,
     clientImage: ClientImg6,
   },
   {
-    clientId: 120,
+    clientId: 119,
     clientImage: ClientImg7,
   },
   {
-    clientId: 121,
+    clientId: 120,
     clientImage: ClientImg8,
   },
   {
-    clientId: 122,
+    clientId: 121,
     clientImage: ClientImg9,
   },
   {
-    clientclientId: 123,
+    clientId: 122,
     clientImage: ClientImg10,
   },
   {
-    clientId: 124,
+    clientclientId: 123,
     clientImage: ClientImg11,
   },
   {
-    clientId: 125,
+    clientId: 124,
     clientImage: ClientImg12,
+  },
+  {
+    clientId: 125,
+    clientImage: ClientImg7,
   },
 ];
