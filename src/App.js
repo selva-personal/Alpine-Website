@@ -1,3 +1,4 @@
+
 import React from "react";
 import "./App.css";
 import {BrowserRouter as Router,Routes,Route,useLocation,Navigate} from "react-router-dom";
@@ -15,6 +16,7 @@ import Services from "./react/components/services/index.jsx";
 import SingleService from "./react/components/single-service/index.jsx";
 import ScrollToTop from "./react/components/ScrollToTop.jsx";
 import HireModal from "./react/components/modals/HireModal.jsx";
+import PrivacyPage from "./react/app/(LayoutOther)/privacy-policy/page.jsx";
 
 function App() {
   return (
@@ -37,13 +39,16 @@ function LayoutWithHeader() {
       <Routes>
         <Route path="/" element={<HomeOne />} />
         {/* MAIN path */}
-         <Route path="/about" element={<AboutPage />} />
+         <Route path="/about-us" element={<AboutPage />} />
          <Route path="/contact" element={<Contact />} />
-
+         <Route path="/services" element={<Services />} />
+         <Route path="/privacy-policy" element={<PrivacyPage />} />
+        
+         
        {/* 
         <Route path="/blog" element={<Blogs />} />
         <Route path="/career" element={<Career />} />
-        <Route path="/services" element={<Services />} /> 
+         
         
          <Route
           path="/services/inpatient-medical-coding-services"
@@ -86,34 +91,34 @@ function LayoutWithHeader() {
 
         {/* TEMP PATHS */}
         {/* <Route path="/about" element={<Navigate to="/" />}/>      */}
-        {/* <Route path="/contact" element={<Navigate to="/" />} /> */}
+        {/* <Route path="/contact" element={<Navigate to="/" />} /> 
+        <Route path="/services" element={<Navigate to="/" />}/>
+        */}
         <Route path="/blog" element={<Navigate to="/" />} />
         <Route path="/career" element={<Navigate to="/" />} />
-        <Route path="/services" element={<Navigate to="/" />}/>
-        
         <Route
           path="/services/inpatient-medical-coding-services"
-          element={<Navigate to="/" />}
+          element={<Services  />}
         />
         <Route
           path="/services/outpatient-medical-coding-services"
-          element={<Navigate to="/" />}
+          element={<Services  />}
         />
         <Route
           path="/services/risk-adjustment"
-          element={<Navigate to="/" />}
+          element={<Services  />}
         />
         <Route
           path="/services/value-added-services"
-          element={<Navigate to="/" />}
+          element={<Services  />}
         />
         <Route
           path="/services/revenue-cycle-management"
-          element={<Navigate to="/" />}
+          element={<Services  />}
         />
         <Route
           path="/services/physician-quality-reporting"
-          element={<Navigate to="/" />}
+          element={<Services  />}
         />
       </Routes>
       <ScrollToTop />

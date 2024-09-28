@@ -24,7 +24,7 @@ const AboutCounter = () => {
           <p className="lg:text-xl text-lg text-gray-300">
             {/*  eslint-disable-next-line react/no-unescaped-entities */}
             Alpine Pro Health consists of a competent group of medical coding
-            professionals—with enough experience in ICD-11, CPT, and most
+            professionals—with enough experience in ICD-10 CM, CPT, and most
             recently, advanced training in HCC Coding—assuring only the best
             quality of accurate and compliant quality assurance. Excellence is
             what we aim for concerning patient data.

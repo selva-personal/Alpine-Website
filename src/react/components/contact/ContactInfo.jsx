@@ -2,16 +2,21 @@ import { IoCall, IoMail } from 'react-icons/io5';
 import SocialButton from '../SocialButton';
 import { FaMapMarkedAlt } from 'react-icons/fa';
 
+import { MdLocationCity, MdMail } from "react-icons/md";
+import { BsFillPhoneVibrateFill } from "react-icons/bs";
+
 const ContactInfo = () => {
   const contactData = {
     contactPhone: '+91 8519899754',
+    contactPhone2: '+1(914)-292-9596',
     contactEmail: 'info@alpineprohealth.com',
-    contactAddress: '97, 98, 1st floor, Jawaharlal Nehru Rd Ashok Nagar, Kasi Estate, West Jafferkhanpet, Chennai, Tamil Nadu, 600083',
+    contactAddress: '97, 98, 1st floor, Jawaharlal Nehru Rd, Ashok Nagar, Kasi Estate, West Jafferkhanpet, Chennai, Tamil Nadu, 600083',
+    contactAddress2: 'No.81/81, 1st Floor, Vellalar St, Mohanram Nagar, Mogappair West, Mogappair, Chennai, Tamil Nadu 600037, India',
   };
 
   const socialLinks = [
     {
-      href: '',
+      href: 'https://www.linkedin.com/company/alpine-pro-health-llp/',
       name: 'linkedin',
     },
     {
@@ -19,7 +24,7 @@ const ContactInfo = () => {
       name: 'instagram',
     },
     {
-      href: '',
+      href: 'https://www.facebook.com/alpineprohealth',
       name: 'facebook',
     },
   ];
@@ -39,9 +44,18 @@ const ContactInfo = () => {
         <div className="flex items-center gap-8 flex-grow">
           <IoCall className="text-5xl text-primary" />
           <div className="text-lg">
-            <p>Phone</p>
+            <p>India</p>
             <a href={`tel:${contactData?.contactPhone}`} className="text-darkGray inline-block">
               {contactData?.contactPhone}
+            </a>
+          </div>
+        </div>
+        <div className="flex items-center gap-8 flex-grow">
+          <BsFillPhoneVibrateFill className="text-5xl text-primary" />
+          <div className="text-lg">
+            <p>United States</p>
+            <a href={`tel:${contactData?.contactPhone2}`} className="text-darkGray inline-block">
+              {contactData?.contactPhone2}
             </a>
           </div>
         </div>
@@ -59,8 +73,16 @@ const ContactInfo = () => {
         <div className="flex gap-8 flex-grow">
           <FaMapMarkedAlt className="text-5xl text-primary" />
           <div className="text-lg">
-            <p>Address</p>
+            <p>Phase 1</p>
             <p className="text-darkGray">{contactData?.contactAddress}</p>
+          </div>
+        </div>
+
+        <div className="flex gap-8 flex-grow">
+          <MdLocationCity className="text-5xl text-primary" />
+          <div className="text-lg">
+            <p>Phase 2</p>
+            <p className="text-darkGray">{contactData?.contactAddress2}</p>
           </div>
         </div>
       </div>

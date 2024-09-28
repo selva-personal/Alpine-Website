@@ -91,7 +91,7 @@ const WhoWeAreHometwo = () => {
               ))}
             </ul>
             <div className="mt-10 w-fit">
-              <Button text="More About Us" link="/about" primary={false} />
+              <Button text="More About Us" link="/about-us" primary={false} />
             </div>
           </div>
           {/* CONTENT */}

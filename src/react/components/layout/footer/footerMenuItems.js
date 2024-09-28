@@ -1,12 +1,12 @@
 export const footerMenuItems = {
   companyLinks: [
-    { text: 'About Us', href: '/about' },
+    { text: 'About Us', href: '/about-us' },
     { text: 'Services', href: '/services' },
     { text: 'Blog', href: '/blog' },
     { text: 'Case Study', href: '/' },
     { text: 'Infographics', href: '/' },
     { text: 'Career', href: '/' },
-    { text: 'Contact Us', href: '/' },
+    { text: 'Contact Us', href: '/contact' },
     { text: 'Privacy Policy', href: '/' },
   ],
   supportLinks: [

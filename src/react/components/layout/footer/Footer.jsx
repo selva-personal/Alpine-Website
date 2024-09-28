@@ -12,7 +12,7 @@ const Footer = () => {
   // Social media links
   const socialLinks = [
     {
-      href: "",
+      href: "https://www.linkedin.com/company/alpine-pro-health-llp/",
       name: "linkedin",
       icon: <FaMapMarkerAlt />, // Add the icon here
     },
@@ -23,7 +23,7 @@ const Footer = () => {
       classNames: "text-[#E4405F] hover:bg-[#E4405F]",
     },
     {
-      href: "",
+      href: "https://www.facebook.com/alpineprohealth",
       name: "facebook",
       icon: <FaMapMarkerAlt />,
     },
@@ -33,7 +33,7 @@ const Footer = () => {
   const addressDetails = [
     {
       branchName: "Phase 1",
-      text: "97, 98, 1st floor, Jawaharlal Nehru Rd Ashok Nagar, Kasi Estate, West Jafferkhanpet, Chennai, Tamil Nadu, 600083",
+      text: "97, 98, 1st floor, Jawaharlal Nehru Rd, Ashok Nagar, Kasi Estate, West Jafferkhanpet, Chennai, Tamil Nadu, 600083",
       icon: FaMapMarkerAlt,
     },
     {
@@ -114,7 +114,7 @@ const Footer = () => {
       {/* Address Section */}
       <div className="flex-1 min-w-[200px]">
         <h5 className="text-2xl mb-[22px] bottom-0 border-b-2 border-solid pb-1 w-fit font-light">
-          Get In Touch
+          Where Are We
         </h5>
         <div className="sm:text-lg space-y-3">
           {addressDetails.map((line, index) => (
