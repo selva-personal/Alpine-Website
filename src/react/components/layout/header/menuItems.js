@@ -73,11 +73,11 @@ export const headerMenuItems = [
         // link: "services",
       },
       // Facility Oriented Coding
-      // {
-      //   text: "Revenue Cycle Management",
-      //   link: "/services/revenue-cycle-management",
-      //   // link: "services",
-      // },
+      {
+        text: "Revenue Cycle Management",
+        link: "/services/revenue-cycle-management",
+        // link: "services",
+      },
       // Professional Coding
       {
         text: "Physician Quality Reporting",

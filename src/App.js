@@ -109,12 +109,12 @@ function LayoutWithHeader() {
           path="/services/value-added-services"
           element={<SingleService singleServiceName={"value-added-services"} />}
         />
-        <Route
+        {/* <Route
           path="/services/revenue-cycle-management"
           element={
             <SingleService singleServiceName={"revenue-cycle-management"} />
           }
-        />
+        /> */}
         <Route
           path="/services/physician-quality-reporting"
           element={
@@ -132,6 +132,10 @@ function LayoutWithHeader() {
         <Route path="/services" element={<Navigate to="/" />}/>
         */}
         <Route path="/blog" element={<Navigate to="/" />} />
+        <Route
+          path="/services/revenue-cycle-management"
+          element={<Services  />}
+        />
         {/* <Route path="/career" element={<Navigate to="/" />} /> */}
         {/* <Route
           path="/services/inpatient-medical-coding-services"
