@@ -1,7 +1,7 @@
-import SingleJob from '@/components/single-career';
+import SingleJob from '../../../../components/single-career';
 
-const SingleJobPage = ({ params }) => {
-  const jobName = params?.job;
+const SingleJobPage = ({ job }) => {
+  const jobName =job;
 
   return (
     <>

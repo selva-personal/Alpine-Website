@@ -1,15 +1,15 @@
-import { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom'; // Import useNavigate from react-router-dom
+import { useCallback, useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom"; // Import useNavigate from react-router-dom
 
-import Loader from '../../components/common/Loader';
-import Title from '../../components/common/Title';
-import { Breadcrumb } from '../../components/common/Breadcrumb';
+import Loader from "../../components/common/Loader";
+import Title from "../../components/common/Title";
+import { Breadcrumb } from "../../components/common/Breadcrumb";
 
-import { careerData } from '../../data/careerData';
-import JobInformation from './JobInformation';
-import useLoader from '../../hooks/useLoader';
-import JobSummery from './JobSummery';
-import JoinOurTeam from './JoinOurTeam';
+import { careerData } from "../../data/careerData";
+import JobInformation from "./JobInformation";
+import useLoader from "../../hooks/useLoader";
+import JobSummery from "./JobSummery";
+import JoinOurTeam from "./JoinOurTeam";
 
 const SingleJob = ({ jobName }) => {
   const loading = useLoader();
@@ -20,16 +20,18 @@ const SingleJob = ({ jobName }) => {
   const navigate = useNavigate(); // Use react-router's useNavigate for navigation
 
   useEffect(() => {
-    const job = jobData?.find(
-      (job) => job?.title?.toLowerCase() === jobName?.split('-')?.join(' ')
-    );
+    const job = jobData?.find((job) => {
+      const exs = job?.title?.toLowerCase();
+      const curr = jobName?.split("-")?.join(" ");
+      return exs == curr;
+    });
     setCurrentJob(job);
   }, [jobData, jobName]);
 
-  useEffect(() => {
+  useCallback(() => {
     if (currentJob === null) {
       // Redirect to a 404 page or show an error message if job is not found
-      navigate('/404'); // Redirect to a 404 route
+      navigate("/404"); // Redirect to a 404 route
     }
   }, [currentJob, navigate]);
 
@@ -43,7 +45,7 @@ const SingleJob = ({ jobName }) => {
 
   return (
     <div>
-      <Breadcrumb title={jobName?.split('-')?.join(' ')} />
+      <Breadcrumb title={jobName?.split("-")?.join(" ")} />
 
       <div className="py-20">
         <div className="container flex md:flex-row flex-col gap-10">
@@ -56,8 +58,8 @@ const SingleJob = ({ jobName }) => {
         <div className="container">
           <div className="max-w-3xl mx-auto">
             <Title
-              title="How to Join Our Dynamic Team"
-              subTitle="Become a part of the TechWizard through our Multi-step hiring process."
+              title="How to Join Our Thriving Team?"
+              subTitle="Become a Part of Alpine Pro Health by Following Our Streamlined Hiring Process."
               titleBlack={true}
               classNames="flex-col-reverse"
             />

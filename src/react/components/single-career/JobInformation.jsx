@@ -68,9 +68,9 @@ const JobInformation = ({ currentJob }) => {
 
       {/* SALARY */}
       <div className="space-y-3 mt-12 mb-14">
-        <h2 className="text-3xl font-semibold capitalize">Salary</h2>
+        {/* <h2 className="text-3xl font-semibold capitalize">Salary</h2>
 
-        <h4 className="text-xl font-medium">{currentJob?.salary}</h4>
+        <h4 className="text-xl font-medium">{currentJob?.salary}</h4> */}
       </div>
       {/* SALARY */}
 

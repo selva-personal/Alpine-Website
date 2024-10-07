@@ -13,7 +13,7 @@ import WebService4 from '../public/assets/images/service/web-dev/General_Surgery
 import WebService5 from '../public/assets/images/service/web-dev/corporate-web-development.png';
 import WebService6 from '../public/assets/images/service/web-dev/all-other-web-development.png';
 
-import AiService1 from '../public/assets/images/service/ai/predective.png';
+import AiService1 from '../public/assets/images/service/ai/physical.jpeg';
 import AiService2 from '../public/assets/images/service/ai/natural-language.png';
 import AiService3 from '../public/assets/images/service/ai/image-rec.png';
 import AiService4 from '../public/assets/images/service/ai/data.png';
@@ -33,14 +33,20 @@ import SoftwareService6 from '../public/assets/images/service/software-dev/socia
 import SoftwareService7 from '../public/assets/images/service/software-dev/Radiology.jpeg';
 import SoftwareService8 from '../public/assets/images/service/software-dev/Pathalogy.jpeg';
 
-import GameService1 from '../public/assets/images/service/game-dev/2d-game.png';
-import GameService2 from '../public/assets/images/service/game-dev/3d-game.png';
+import GameService1 from '../public/assets/images/service/game-dev/restro.jpeg';
+import GameService2 from '../public/assets/images/service/game-dev/prospective.jpeg';
+import GameService3 from '../public/assets/images/service/game-dev/concurrent.jpeg';
+import GameService4 from '../public/assets/images/service/game-dev/radv.jpeg';
 
-import AppService1 from '../public/assets/images/service/mobile-app-dev/games.png';
-import AppService2 from '../public/assets/images/service/mobile-app-dev/electronix.png';
-import AppService3 from '../public/assets/images/service/mobile-app-dev/clothings.png';
-import AppService4 from '../public/assets/images/service/mobile-app-dev/calculating.png';
-import AppService5 from '../public/assets/images/service/mobile-app-dev/attendence.png';
+import AppService1 from '../public/assets/images/service/mobile-app-dev/TransionalCare.jpeg';
+import AppService2 from '../public/assets/images/service/mobile-app-dev/remoteMonitor.jpeg';
+import AppService3 from '../public/assets/images/service/mobile-app-dev/chronic.jpeg';
+import AppService4 from '../public/assets/images/service/mobile-app-dev/homeHealth.jpeg';
+import AppService5 from '../public/assets/images/service/mobile-app-dev/princiCare.jpeg';
+import AppService6 from '../public/assets/images/service/mobile-app-dev/hosPiceCoding_1.jpeg';
+import AppService7 from '../public/assets/images/service/mobile-app-dev/MIPS_1.jpeg';
+import AppService8 from '../public/assets/images/service/mobile-app-dev/hedis_1.jpeg';
+import AppService9 from '../public/assets/images/service/mobile-app-dev/Oasis.jpeg';
 
 import DigitalService1 from '../public/assets/images/service/digital-agency/id-card.png';
 import DigitalService2 from '../public/assets/images/service/digital-agency/logo-design.png';
@@ -321,7 +327,7 @@ export const servicesData = [
         subServiceName: 'Prospective Reviews',
         subServiceDetails: [
           {
-            image: GameService1,
+            image: GameService2,
             title: 'Prospective Reviews',
             description: 'Prospective reviews in risk adjustment coding identify documentation gaps early, improving compliance and reimbursement accuracy.',
           },
@@ -332,7 +338,7 @@ export const servicesData = [
         subServiceName: 'Concurrent Reviews',
         subServiceDetails: [
           {
-            image: GameService1,
+            image: GameService3,
             title: 'Concurrent Reviews',
             description: 'Prospective reviews in risk adjustment coding ensure that there is an early identification of the gaps in documentation and improves the compliance and accuracy level in the reimbursement process.',
           },
@@ -343,7 +349,7 @@ export const servicesData = [
         subServiceName: 'RADV Audits',
         subServiceDetails: [
           {
-            image: GameService1,
+            image: GameService4,
             title: 'RADV Audits',
             description: 'RADV audits in risk adjustment coding validate the accuracy of diagnosis and ensure the requirement is in compliance so that the reimbursement potential is maximized.',
           },
@@ -426,7 +432,7 @@ export const servicesData = [
         subServiceName: 'Chronic Care Management',
         subServiceDetails: [
           {
-            image: AppService4,
+            image: AppService3,
             title: 'Chronic Care Management',
             description: 'Chronic Care Management Optimizes Patient Outcomes through Personalized Care Plans and Continuous Health Monitoring Supports.',
           },
@@ -454,7 +460,7 @@ export const servicesData = [
         subServiceName: 'Home Health Services',
         subServiceDetails: [
           {
-            image: AppService4,
+            image: AppService5,
             title: 'Home Health Services',
             description: `Home Health Services: Personalized recovery and independence in one's home.`,
           },
@@ -465,7 +471,7 @@ export const servicesData = [
         subServiceName: 'Hospice Coding Services',
         subServiceDetails: [
           {
-            image: AppService4,
+            image: AppService6,
             title: 'Hospice Coding Services',
             description: `Care improvement and compliance for specialized hospice coding services to help secure accurate reimbursement.`,
           },
@@ -476,7 +482,7 @@ export const servicesData = [
         subServiceName: 'MIPS',
         subServiceDetails: [
           {
-            image: AppService4,
+            image: AppService7,
             title: 'MIPS',
             description: `MIPS for best achievable reimbursement, streamlined reporting and better patient outcomes.`,
           },
@@ -487,7 +493,7 @@ export const servicesData = [
         subServiceName: 'HEDIS',
         subServiceDetails: [
           {
-            image: AppService4,
+            image: AppService8,
             title: 'HEDIS',
             description: `Use HEDIS metrics to improve quality of care, encourage improvements, and superior health outcomes.`,
           },
@@ -498,7 +504,7 @@ export const servicesData = [
         subServiceName: 'OASIS',
         subServiceDetails: [
           {
-            image: AppService4,
+            image: AppService9,
             title: 'OASIS',
             description: `Implementation of OASIS assessments to enhance patient outcomes, advanced care planning, as well as maintaining compliance with regulation.`,
           },

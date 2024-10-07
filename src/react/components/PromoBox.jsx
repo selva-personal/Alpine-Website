@@ -11,13 +11,12 @@ const PromoBox = () => {
           <div>
             {/* TITLE */}
             {/* eslint-disable-next-line react/no-unescaped-entities */}
-            <h4 className="sm:text-4xl text-3xl from-bold ">Let's Start a conversation today!</h4>
+            <h4 className="sm:text-4xl text-3xl from-bold" style={{color:"black"}}>Let's Start a conversation today!</h4>
 
             {/* DESCRIPTION */}
-            <p className="text-lg font-light">
+            <p className="text-lg font-light"  style={{color:"#000000"}}>
               {/* eslint-disable-next-line react/no-unescaped-entities */}
-              We're here to help you bring your project to life and we're experienced in handling
-              overseas projects too.
+              Step into the future of medical coding with our expert solutions. Let us solve your coding issues!
             </p>
           </div>
 

@@ -85,7 +85,7 @@ const JobSummery = ({ currentJob }) => {
           </li>
 
           {/* Application Deadline */}
-          <li className="text-lg flex gap-3 items-start">
+          {/* <li className="text-lg flex gap-3 items-start">
             <span>
               <FaBatteryEmpty className="text-2xl text-primary mt-2" />
             </span>
@@ -93,7 +93,7 @@ const JobSummery = ({ currentJob }) => {
               <p className="text-gray-600">Application Deadline</p>
               <p>{currentJob?.applicationDeadline}</p>
             </div>
-          </li>
+          </li> */}
         </ul>
       </div>
       {/* SUMMERY */}

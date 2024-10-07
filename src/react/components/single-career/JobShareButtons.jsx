@@ -5,7 +5,7 @@ const JobShareButtons = ({ jobTitle }) => {
   return (
     <ul className="flex items-center gap-4 ">
       {/* SOCIAL JOB SHARE BUTTONS */}
-      <li className="w-12 h-12 rounded-full border border-solid border-gray-400 grid place-items-center">
+      {/* <li className="w-12 h-12 rounded-full border border-solid border-gray-400 grid place-items-center">
         <FacebookShareButton
           url={`https://techwizard-template.vercel.app/career/${jobTitle
             ?.toLowerCase()
@@ -14,7 +14,7 @@ const JobShareButtons = ({ jobTitle }) => {
         >
           <FaFacebook className="text-3xl text-[#2374E1]" />
         </FacebookShareButton>
-      </li>
+      </li> */}
       <li className="w-12 h-12 rounded-full border border-solid border-gray-400 grid place-items-center">
         <TwitterShareButton
           url={`https://techwizard-template.vercel.app/career/${jobTitle

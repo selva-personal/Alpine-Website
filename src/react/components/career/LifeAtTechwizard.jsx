@@ -3,11 +3,11 @@ import Title from '../../components/common/Title'; // Adjust the import path as 
 
 const LifeAtTechwizard = ({ lifeAtTechWizardData }) => {
   return (
-    <section id="life-at-techwizard" className="py-20 border-b border-solid border-gray-200">
+    <section id="life-at-alpineprohealth" className="py-20 border-b border-solid border-gray-200">
       <div className="container">
         <Title
-          title="At TechWizard, Collaboration is Key, and Every Employee is an Owner in Our Shared Success Story."
-          subTitle="Life at TechWizard"
+          title="At Alpine Pro Health, we are collaboration-enabling each employee toward mutual success in healthcare innovation."
+          subTitle="Life at Alpine Pro Health"
           primary={true}
         />
 

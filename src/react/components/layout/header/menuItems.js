@@ -73,11 +73,11 @@ export const headerMenuItems = [
         // link: "services",
       },
       // Facility Oriented Coding
-      {
-        text: "Revenue Cycle Management",
-        link: "/services/revenue-cycle-management",
-        // link: "services",
-      },
+      // {
+      //   text: "Revenue Cycle Management",
+      //   link: "/services/revenue-cycle-management",
+      //   // link: "services",
+      // },
       // Professional Coding
       {
         text: "Physician Quality Reporting",
@@ -95,10 +95,10 @@ export const headerMenuItems = [
   {
     text: "Career",
     link: "career",
-    dropdownMenu: [
-      { text: "Career", link: "/career" },
-      { text: "Single Career", link: "/" },
-    ],
+    // dropdownMenu: [
+    //   { text: "Career", link: "/career" },
+    //   // { text: "Single Career", link: "/" },
+    // ],
   },
   /*
   {
@@ -111,21 +111,21 @@ export const headerMenuItems = [
     ],
   },
   */
-  {
-    text: "Resources",
-    link: "blog",
-    dropdownMenu: [
-      { text: "Blog", link: "/blog" },
-      {
-        text: "Case Study",
-        link: "/blog/the-ever-expanding-horizons-of-web-development",
-      },
-      {
-        text: "Infographics",
-        link: "/",
-      },
-    ],
-  },
+  // {
+  //   text: "Resources",
+  //   link: "blog",
+  //   dropdownMenu: [
+  //     { text: "Blog", link: "/blog" },
+  //     {
+  //       text: "Case Study",
+  //       link: "/blog/the-ever-expanding-horizons-of-web-development",
+  //     },
+  //     {
+  //       text: "Infographics",
+  //       link: "/",
+  //     },
+  //   ],
+  // },
   // {
   //   text: 'Pages',
   //   link: '#',

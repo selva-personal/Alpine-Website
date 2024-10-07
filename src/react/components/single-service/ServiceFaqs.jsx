@@ -16,7 +16,7 @@ const ServiceFaqs = ({ serviceFAQs }) => {
   };
   return (
     <>
-      {serviceFAQs && (
+      {/* {serviceFAQs && (
         <div className="py-20">
           <div className="container space-y-10 flex flex-col items-center">
             <Title
@@ -25,12 +25,10 @@ const ServiceFaqs = ({ serviceFAQs }) => {
               primary={true}
               classNames="mb-5"
             />
-
-            {/* SERVICE FAQS */}
             <ul className="space-y-6">
               {serviceFAQs?.map((item, i) => (
                 <li key={item.id}>
-                  {/* FAQ ITEM */}
+                 
                   <Accordion
                     item={item}
                     open={openAccodion === i}
@@ -41,7 +39,7 @@ const ServiceFaqs = ({ serviceFAQs }) => {
             </ul>
           </div>
         </div>
-      )}
+      )} */}
     </>
   );
 };

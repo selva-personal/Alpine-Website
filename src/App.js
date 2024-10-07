@@ -1,7 +1,12 @@
-
 import React from "react";
 import "./App.css";
-import {BrowserRouter as Router,Routes,Route,useLocation,Navigate} from "react-router-dom";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  useLocation,
+  Navigate,
+} from "react-router-dom";
 import "../src/react/styles/custom.css";
 import "../src/react/styles/style.css";
 import { ModalProvider } from "./react/context/ModalContext";
@@ -17,6 +22,7 @@ import SingleService from "./react/components/single-service/index.jsx";
 import ScrollToTop from "./react/components/ScrollToTop.jsx";
 import HireModal from "./react/components/modals/HireModal.jsx";
 import PrivacyPage from "./react/app/(LayoutOther)/privacy-policy/page.jsx";
+import SingleJobPage from "./react/app/(LayoutOther)/career/[job]/page.jsx";
 
 function App() {
   return (
@@ -39,11 +45,47 @@ function LayoutWithHeader() {
       <Routes>
         <Route path="/" element={<HomeOne />} />
         {/* MAIN path */}
-         <Route path="/about-us" element={<AboutPage />} />
-         <Route path="/contact" element={<Contact />} />
-         <Route path="/services" element={<Services />} />
-         <Route path="/privacy-policy" element={<PrivacyPage />} />
-         <Route
+        <Route path="/about-us" element={<AboutPage />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/services" element={<Services />} />
+        <Route path="/privacy-policy" element={<PrivacyPage />} />
+        <Route path="/career" element={<Career />} />
+
+        {/* Career job page */}
+
+        <Route
+          path="/career/content-writer"
+          element={<SingleJobPage job={"content-writer"} />}
+        />
+
+        <Route
+          path="/career/frontend-developer"
+          element={<SingleJobPage job={"frontend-developer"} />}
+        />
+
+        <Route
+          path="/career/backend-developer-node-(mid-level)"
+          element={<SingleJobPage job={"backend-developer-node-(mid-level)"} />}
+        />
+
+        <Route
+          path="/career/junior-devops-engineer"
+          element={<SingleJobPage job={"junior-devops-engineer"} />}
+        />
+
+        <Route
+          path="/career/sqa-engineer"
+          element={<SingleJobPage job={"sqa-engineer"} />}
+        />
+
+        <Route
+          path="/career/unreal-engine-developer"
+          element={<SingleJobPage job={"unreal-engine-developer"} />}
+        />
+
+        {/* Service single page */}
+
+        <Route
           path="/services/inpatient-medical-coding-services"
           element={
             <SingleService
@@ -79,10 +121,9 @@ function LayoutWithHeader() {
             <SingleService singleServiceName={"physician-quality-reporting"} />
           }
         />
-         
-       {/* 
+        {/* 
         <Route path="/blog" element={<Blogs />} />
-        <Route path="/career" element={<Career />} />
+        
         */}
 
         {/* TEMP PATHS */}
@@ -91,7 +132,7 @@ function LayoutWithHeader() {
         <Route path="/services" element={<Navigate to="/" />}/>
         */}
         <Route path="/blog" element={<Navigate to="/" />} />
-        <Route path="/career" element={<Navigate to="/" />} />
+        {/* <Route path="/career" element={<Navigate to="/" />} /> */}
         {/* <Route
           path="/services/inpatient-medical-coding-services"
           element={<Services  />}
