@@ -43,13 +43,6 @@ function LayoutWithHeader() {
          <Route path="/contact" element={<Contact />} />
          <Route path="/services" element={<Services />} />
          <Route path="/privacy-policy" element={<PrivacyPage />} />
-        
-         
-       {/* 
-        <Route path="/blog" element={<Blogs />} />
-        <Route path="/career" element={<Career />} />
-         
-        
          <Route
           path="/services/inpatient-medical-coding-services"
           element={
@@ -86,7 +79,10 @@ function LayoutWithHeader() {
             <SingleService singleServiceName={"physician-quality-reporting"} />
           }
         />
-        
+         
+       {/* 
+        <Route path="/blog" element={<Blogs />} />
+        <Route path="/career" element={<Career />} />
         */}
 
         {/* TEMP PATHS */}
@@ -96,7 +92,7 @@ function LayoutWithHeader() {
         */}
         <Route path="/blog" element={<Navigate to="/" />} />
         <Route path="/career" element={<Navigate to="/" />} />
-        <Route
+        {/* <Route
           path="/services/inpatient-medical-coding-services"
           element={<Services  />}
         />
@@ -119,7 +115,7 @@ function LayoutWithHeader() {
         <Route
           path="/services/physician-quality-reporting"
           element={<Services  />}
-        />
+        /> */}
       </Routes>
       <ScrollToTop />
       <Footer />

@@ -46,20 +46,20 @@ export const headerMenuItems = [
     dropdownMenu: [
       {
         text: "Inpatient Medical Coding Services",
-        // link: "/services/inpatient-medical-coding-services",
-        link: "services",
+        link: "/services/inpatient-medical-coding-services",
+        // link: "services",
 
       },
       {
         text: "Outpatient Medical Coding Services",
-        // link: "/services/outpatient-medical-coding-services",
-        link: "services",
+        link: "/services/outpatient-medical-coding-services",
+        // link: "services",
       },
       // Medical Coding
       {
         text: "Risk Adjustment",
-        // link: "/services/risk-adjustment",
-        link: "services",
+        link: "/services/risk-adjustment",
+        // link: "services",
       },
       // Evaluation Management
       // {
@@ -69,20 +69,20 @@ export const headerMenuItems = [
       // Risk Adjustment Coding
       {
         text: "Value Added Services",
-        // link: "/services/value-added-services",
-        link: "services",
+        link: "/services/value-added-services",
+        // link: "services",
       },
       // Facility Oriented Coding
       {
         text: "Revenue Cycle Management",
-        // link: "/services/revenue-cycle-management",
-        link: "services",
+        link: "/services/revenue-cycle-management",
+        // link: "services",
       },
       // Professional Coding
       {
         text: "Physician Quality Reporting",
-        // link: "/services/physician-quality-reporting",
-        link: "services",
+        link: "/services/physician-quality-reporting",
+        // link: "services",
       },
       /*
       {
@@ -126,18 +126,18 @@ export const headerMenuItems = [
       },
     ],
   },
-  {
-    text: 'Pages',
-    link: '#',
-    dropdownMenu: [
-      // { text: 'Login', link: '/login' },
-      // { text: 'Register', link: '/register' },
-      // { text: 'Faq', link: '/faq' },
-      // { text: 'Not Found Page', link: '/not-found' },
-      // { text: 'Terms and Conditions', link: '/terms-and-conditions' },
-      { text: 'Privacy Policy', link: '/privacy-policy' },
-    ],
-  },
+  // {
+  //   text: 'Pages',
+  //   link: '#',
+  //   dropdownMenu: [
+  //     // { text: 'Login', link: '/login' },
+  //     // { text: 'Register', link: '/register' },
+  //     // { text: 'Faq', link: '/faq' },
+  //     // { text: 'Not Found Page', link: '/not-found' },
+  //     // { text: 'Terms and Conditions', link: '/terms-and-conditions' },
+  //     { text: 'Privacy Policy', link: '/privacy-policy' },
+  //   ],
+  // },
   {
     text: "Contact Us",
     // link: "contact",

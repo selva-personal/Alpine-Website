@@ -6,10 +6,10 @@ import AiImage from '../public/assets/images/service/Physician_Quality_Reporting
 import DigitalAgencyImage from '../public/assets/images/service/Revenue_Cycle_Management_4.png';
 
 
-import WebService1 from '../public/assets/images/service/web-dev/custom-web-development.png';
-import WebService2 from '../public/assets/images/service/web-dev/ecommerce-development.png';
-import WebService3 from '../public/assets/images/service/web-dev/lms-development.png';
-import WebService4 from '../public/assets/images/service/web-dev/marketplace-development.png';
+import WebService1 from '../public/assets/images/service/web-dev/IPDRG_4.jpeg';
+import WebService2 from '../public/assets/images/service/web-dev/E&M_IP_2.jpeg';
+import WebService3 from '../public/assets/images/service/web-dev/Anesthesia_2.jpeg';
+import WebService4 from '../public/assets/images/service/web-dev/General_Surgery_2.jpeg';
 import WebService5 from '../public/assets/images/service/web-dev/corporate-web-development.png';
 import WebService6 from '../public/assets/images/service/web-dev/all-other-web-development.png';
 
@@ -24,14 +24,14 @@ import AiService8 from '../public/assets/images/service/ai/automated.png';
 import AiService9 from '../public/assets/images/service/ai/vertual.png';
 import AiService10 from '../public/assets/images/service/ai/robot.png';
 
-import SoftwareService1 from '../public/assets/images/service/software-dev/e-commerce.png';
+import SoftwareService1 from '../public/assets/images/service/software-dev/SDS.jpeg';
 import SoftwareService2 from '../public/assets/images/service/software-dev/custom-web.png';
-import SoftwareService3 from '../public/assets/images/service/software-dev/cart.png';
+import SoftwareService3 from '../public/assets/images/service/software-dev/ED.jpeg';
 import SoftwareService4 from '../public/assets/images/service/software-dev/payment-getway.png';
-import SoftwareService5 from '../public/assets/images/service/software-dev/auth.png';
+import SoftwareService5 from '../public/assets/images/service/software-dev/E_D.jpeg';
 import SoftwareService6 from '../public/assets/images/service/software-dev/social-feed.png';
-import SoftwareService7 from '../public/assets/images/service/software-dev/ERP.png';
-import SoftwareService8 from '../public/assets/images/service/software-dev/CRM.png';
+import SoftwareService7 from '../public/assets/images/service/software-dev/Radiology.jpeg';
+import SoftwareService8 from '../public/assets/images/service/software-dev/Pathalogy.jpeg';
 
 import GameService1 from '../public/assets/images/service/game-dev/2d-game.png';
 import GameService2 from '../public/assets/images/service/game-dev/3d-game.png';
@@ -61,76 +61,76 @@ export const servicesData = [
     subServices: [
       {
         subServiceId: 201,
-        subServiceName: 'Custom Web Development',
+        subServiceName: 'IPDRG',
         subServiceDetails: [
           {
             image: WebService1,
-            title: 'Custom Web Development',
+            title: 'IPDRG',
             description:
-              "Empower your business with TechWizard.'s bespoke web development solutions, tailored to elevate your online presence..",
+              "IPDRG improves coding accuracy, reimbursement, compliance, and financial results in a hospital setting.",
           },
         ],
       },
       {
         subServiceId: 202,
-        subServiceName: 'eCommerce Development',
+        subServiceName: 'E&M IP',
         subServiceDetails: [
           {
             image: WebService2,
-            title: 'eCommerce Development',
+            title: 'E&M IP',
             description:
-              "Elevate your online business with TechWizard.'s cutting-edge eCommerce Development solutions..",
+              "E&M IP increases quality documentation; thus, raises coding accuracy, reimbursement, and compliance for inpatient services.",
           },
         ],
       },
       {
         subServiceId: 203,
-        subServiceName: 'LMS Development',
+        subServiceName: 'Anesthesia',
         subServiceDetails: [
           {
             image: WebService3,
-            title: 'LMS Development',
+            title: 'Anesthesia',
             description:
-              "Revolutionize learning with TechWizard.'s LMS Development, delivering scalable, intuitive solutions for seamless training, collaboration.",
+              "Anesthesia as a service ensures proper billing; hence, its compliance, good reimbursement, and effective management of healthcare.",
           },
         ],
       },
       {
         subServiceId: 204,
-        subServiceName: 'Marketplace Development',
+        subServiceName: 'General Surgery',
         subServiceDetails: [
           {
             image: WebService4,
-            title: 'Marketplace Development',
+            title: 'General Surgery',
             description:
-              "Unlock unparalleled growth with TechWizard.'s Marketplace Development, crafting dynamic platforms that elevate businesses through seamless integration, innovation.",
+              "General Surgery coding enhances coding for accuracy, increases reimbursement, supports compliance, and is best suited for the outcome of patient care.",
           },
         ],
       },
-      {
-        subServiceId: 205,
-        subServiceName: 'Corporate Web Development',
-        subServiceDetails: [
-          {
-            image: WebService5,
-            title: 'Corporate Web Development',
-            description:
-              "Transform your corporate presence with TechWizard.'s expert Corporate Web Development services.",
-          },
-        ],
-      },
-      {
-        subServiceId: 206,
-        subServiceName: 'All others Web Development',
-        subServiceDetails: [
-          {
-            image: WebService6,
-            title: 'All others Web Development',
-            description:
-              'Revolutionize your digital presence with TechWizard. Elevate your web development experience with our cutting-edge solutions.',
-          },
-        ],
-      },
+      // {
+      //   subServiceId: 205,
+      //   subServiceName: 'Corporate Web Development',
+      //   subServiceDetails: [
+      //     {
+      //       image: WebService5,
+      //       title: 'Corporate Web Development',
+      //       description:
+      //         "Transform your corporate presence with TechWizard.'s expert Corporate Web Development services.",
+      //     },
+      //   ],
+      // },
+      // {
+      //   subServiceId: 206,
+      //   subServiceName: 'All others Web Development',
+      //   subServiceDetails: [
+      //     {
+      //       image: WebService6,
+      //       title: 'All others Web Development',
+      //       description:
+      //         'Revolutionize your digital presence with TechWizard. Elevate your web development experience with our cutting-edge solutions.',
+      //     },
+      //   ],
+      // },
     ],
     serviceFAQs: [
       {
@@ -177,67 +177,84 @@ export const servicesData = [
     subServices: [
       {
         subServiceId: 201,
-        subServiceName: 'website',
+        subServiceName: 'SDS(Same Day Surgery)',
         subServiceDetails: [
           {
             image: SoftwareService1,
-            title: 'E-commerce Integration',
-            description: 'Online store integration for convenient transactions.',
+            title: 'SDS(Same Day Surgery)',
+            description: 'Same-day surgery in outpatient coding: Improves Productivity Ensures Proper Billing Enhances Reimbursement.',
           },
-          {
-            image: SoftwareService2,
-            title: 'Custom Web Applications',
-            description: 'Tailored web solutions for specific business needs.',
-          },
+          // {
+          //   image: SoftwareService2,
+          //   title: 'ED Professional & Facility',
+          //   description: 'ED Professional & Facility.',
+          // },
         ],
       },
       {
         subServiceId: 202,
-        subServiceName: 'online store',
+        subServiceName: 'ED Professional & Facility',
         subServiceDetails: [
           {
             image: SoftwareService3,
-            title: 'Shopping Cart Functionality',
-            description: 'Seamless shopping cart experience for customers.',
+            title: 'ED Professional & Facility',
+            description: 'ED Provider and Facility coding will improve accuracy, increase revenue, ensure compliance and enhance patient care.',
           },
-          {
-            image: SoftwareService4,
-            title: 'Payment Gateway Integration',
-            description: 'Secure integration of payment methods for online transactions.',
-          },
+          // {
+          //   image: SoftwareService4,
+          //   title: 'Payment Gateway Integration',
+          //   description: 'Secure integration of payment methods for online transactions.',
+          // },
         ],
       },
       {
         subServiceId: 203,
-        subServiceName: 'social app',
+        subServiceName: 'E&M OP',
         subServiceDetails: [
           {
             image: SoftwareService5,
-            title: 'User Authentication',
-            description: 'Secure user identity verification for app access.',
+            title: 'E&M OP',
+            description: 'E&M OP coding Improves the accuracy of documentation for better reimbursement, compliance, and streamlines out-patient care.',
           },
-          {
-            image: SoftwareService6,
-            title: 'Real-time Social Feeds',
-            description: 'Instant updates of social interactions and content.',
-          },
+          // {
+          //   image: SoftwareService6,
+          //   title: 'Real-time Social Feeds',
+          //   description: 'Instant updates of social interactions and content.',
+          // },
         ],
       },
       {
         subServiceId: 204,
-        subServiceName: 'Custom Software',
+        subServiceName: 'Radiology',
         subServiceDetails: [
           {
             image: SoftwareService7,
-            title: 'ERP',
+            title: 'Radiology',
             description:
-              'Tailored ERP solutions, customized to perfection for client-specific requirements.',
+              'Radiology in out-patient medical coding plays a vital role in accurate diagnosis, billing, and compliance for optimal benefits towards effective patient care.',
           },
+          // {
+          //   image: SoftwareService8,
+          //   title: 'CRM',
+          //   description: 'Our CRM solutions, expertly crafted to meet unique business needs.',
+          // },
+        ],
+      },
+      {
+        subServiceId: 205,
+        subServiceName: 'Lab & Pathology',
+        subServiceDetails: [
           {
             image: SoftwareService8,
-            title: 'CRM',
-            description: 'Our CRM solutions, expertly crafted to meet unique business needs.',
+            title: 'Lab & Pathology',
+            description:
+              'Lab and pathology coding ensures accurate reimbursement, compliance, and hence enhances patient care for effective management of data.',
           },
+          // {
+          //   image: SoftwareService8,
+          //   title: 'CRM',
+          //   description: 'Our CRM solutions, expertly crafted to meet unique business needs.',
+          // },
         ],
       },
     ],
@@ -285,17 +302,50 @@ export const servicesData = [
     subServices: [
       {
         subServiceId: 201,
-        subServiceName: 'game',
+        subServiceName: 'Retrospective Reviews',
         subServiceDetails: [
           {
             image: GameService1,
-            title: '2d games',
-            description: 'Engaging 2D game development for immersive user experiences.',
+            title: 'Retrospective Reviews',
+            description: 'Retrospective reviews in risk adjustment coding make sure that the documentation is accurate enough to help out in the reimbursement process and quality care.',
           },
+          // {
+          //   image: GameService2,
+          //   title: 'Prospective Reviews',
+          //   description: 'Prospective reviews in risk adjustment coding identify documentation gaps early, improving compliance and reimbursement accuracy.',
+          // },
+        ],
+      },
+      {
+        subServiceId: 202,
+        subServiceName: 'Prospective Reviews',
+        subServiceDetails: [
           {
-            image: GameService2,
-            title: '3d games',
-            description: 'Creating dynamic 3D games with captivating graphics and gameplay.',
+            image: GameService1,
+            title: 'Prospective Reviews',
+            description: 'Prospective reviews in risk adjustment coding identify documentation gaps early, improving compliance and reimbursement accuracy.',
+          },
+        ],
+      },
+      {
+        subServiceId: 203,
+        subServiceName: 'Concurrent Reviews',
+        subServiceDetails: [
+          {
+            image: GameService1,
+            title: 'Concurrent Reviews',
+            description: 'Prospective reviews in risk adjustment coding ensure that there is an early identification of the gaps in documentation and improves the compliance and accuracy level in the reimbursement process.',
+          },
+        ],
+      },
+      {
+        subServiceId: 204,
+        subServiceName: 'RADV Audits',
+        subServiceDetails: [
+          {
+            image: GameService1,
+            title: 'RADV Audits',
+            description: 'RADV audits in risk adjustment coding validate the accuracy of diagnosis and ensure the requirement is in compliance so that the reimbursement potential is maximized.',
           },
         ],
       },
@@ -344,47 +394,113 @@ export const servicesData = [
     subServices: [
       {
         subServiceId: 201,
-        subServiceName: 'Gaming Apps',
+        subServiceName: 'Transitional Care Management',
         subServiceDetails: [
           {
             image: AppService1,
-            title: 'games',
+            title: 'Transitional Care Management',
             description:
-              'Engaging mobile game development for immersive entertainment experiences.',
+              'Transitional care management improves outcomes by ensuring coordination of services, preventing readmissions, and enabling continuous care.',
           },
         ],
       },
       {
         subServiceId: 202,
-        subServiceName: 'e-commerce apps',
+        subServiceName: 'Remote Patient Monitoring',
         subServiceDetails: [
           {
             image: AppService2,
-            title: 'electronics',
-            description: 'Creating mobile apps for electronics shopping and seamless transactions.',
+            title: 'Remote Patient Monitoring',
+            description: 'Distant Monitoring of the Patient Improves Health Care Service. Enhances Involvement of Patients While also Fostering Proactive Health Management.',
           },
-          {
-            image: AppService3,
-            title: 'clothing',
-            description:
-              'Developing mobile apps for clothing retail with easy browsing and checkout.',
-          },
+          // {
+          //   image: AppService3,
+          //   title: 'clothing',
+          //   description:
+          //     'Developing mobile apps for clothing retail with easy browsing and checkout.',
+          // },
         ],
       },
       {
         subServiceId: 203,
-        subServiceName: 'Utility Apps',
+        subServiceName: 'Chronic Care Management',
         subServiceDetails: [
           {
             image: AppService4,
-            title: 'calculating',
-            description: 'Functional utility apps for various mathematical and calculation needs.',
+            title: 'Chronic Care Management',
+            description: 'Chronic Care Management Optimizes Patient Outcomes through Personalized Care Plans and Continuous Health Monitoring Supports.',
           },
+          // {
+          //   image: AppService5,
+          //   title: 'attendence',
+          //   description:
+          //     'Creating attendance tracking apps for educational and organizational purposes.',
+          // },
+        ],
+      },
+      {
+        subServiceId: 204,
+        subServiceName: 'Principle Care Management',
+        subServiceDetails: [
           {
-            image: AppService5,
-            title: 'attendence',
-            description:
-              'Creating attendance tracking apps for educational and organizational purposes.',
+            image: AppService4,
+            title: 'Principle Care Management',
+            description: 'Principle Care Management ensures better patient outcomes with personalized care coordination and best-in-class health management services.',
+          },
+        ],
+      },
+      {
+        subServiceId: 205,
+        subServiceName: 'Home Health Services',
+        subServiceDetails: [
+          {
+            image: AppService4,
+            title: 'Home Health Services',
+            description: `Home Health Services: Personalized recovery and independence in one's home.`,
+          },
+        ],
+      },
+      {
+        subServiceId: 206,
+        subServiceName: 'Hospice Coding Services',
+        subServiceDetails: [
+          {
+            image: AppService4,
+            title: 'Hospice Coding Services',
+            description: `Care improvement and compliance for specialized hospice coding services to help secure accurate reimbursement.`,
+          },
+        ],
+      },
+      {
+        subServiceId: 207,
+        subServiceName: 'MIPS',
+        subServiceDetails: [
+          {
+            image: AppService4,
+            title: 'MIPS',
+            description: `MIPS for best achievable reimbursement, streamlined reporting and better patient outcomes.`,
+          },
+        ],
+      },
+      {
+        subServiceId: 208,
+        subServiceName: 'HEDIS',
+        subServiceDetails: [
+          {
+            image: AppService4,
+            title: 'HEDIS',
+            description: `Use HEDIS metrics to improve quality of care, encourage improvements, and superior health outcomes.`,
+          },
+        ],
+      },
+      {
+        subServiceId: 209,
+        subServiceName: 'OASIS',
+        subServiceDetails: [
+          {
+            image: AppService4,
+            title: 'OASIS',
+            description: `Implementation of OASIS assessments to enhance patient outcomes, advanced care planning, as well as maintaining compliance with regulation.`,
           },
         ],
       },
@@ -500,78 +616,78 @@ export const servicesData = [
     subServices: [
       {
         subServiceId: 201,
-        subServiceName: 'Machine Learning Solutions',
+        subServiceName: 'Physician Quality Reporting',
         subServiceDetails: [
           {
             image: AiService1,
-            title: 'Predictive Analytics',
-            description: 'Insights from data patterns for future decision-making.',
+            title: 'Physician Quality Reporting',
+            description: 'How Alpine Pro Health ensures accurate Physician Quality Reporting, enhancing compliance, reimbursement, and overall healthcare quality.',
           },
-          {
-            image: AiService2,
-            title: 'Natural Language Processing',
-            description: 'Interact with computers through human language understanding.',
-          },
-          {
-            image: AiService3,
-            title: 'Image Recognition',
-            description: "AI's visual comprehension for various applications.",
-          },
+          // {
+          //   image: AiService2,
+          //   title: 'Natural Language Processing',
+          //   description: 'Interact with computers through human language understanding.',
+          // },
+          // {
+          //   image: AiService3,
+          //   title: 'Image Recognition',
+          //   description: "AI's visual comprehension for various applications.",
+          // },
         ],
       },
-      {
-        subServiceId: 202,
-        subServiceName: 'Data Analysis Tools',
-        subServiceDetails: [
-          {
-            image: AiService4,
-            title: 'Data Visualization',
-            description: 'Present insights visually for informed decision-making',
-          },
-          {
-            image: AiService5,
-            title: 'Pattern Recognition',
-            description: 'Identify patterns in complex data for valuable insights.',
-          },
-        ],
-      },
-      {
-        subServiceId: 203,
-        subServiceName: 'Voice Assistants',
-        subServiceDetails: [
-          {
-            image: AiService6,
-            title: 'google assistant',
-            description: 'Interactive AI voice service for seamless user experiences.',
-          },
-          {
-            image: AiService7,
-            title: 'Amazon Alexa',
-            description: 'AI voice assistant enhancing smart living and convenience.',
-          },
-        ],
-      },
-      {
-        subServiceId: 204,
-        subServiceName: 'Robotic Process Automation',
-        subServiceDetails: [
-          {
-            image: AiService8,
-            title: 'Automated Workflows',
-            description: 'Efficiently automate repetitive tasks for enhanced productivity.',
-          },
-          {
-            image: AiService9,
-            title: 'Virtual Assistants',
-            description: 'AI-powered assistants to streamline and enhance daily tasks.',
-          },
-          {
-            image: AiService10,
-            title: 'robot',
-            description: 'Integrating AI for automating physical processes and tasks.',
-          },
-        ],
-      },
+      // {
+      //   subServiceId: 202,
+      //   subServiceName: 'Data Analysis Tools',
+      //   subServiceDetails: [
+      //     {
+      //       image: AiService4,
+      //       title: 'Data Visualization',
+      //       description: 'Present insights visually for informed decision-making',
+      //     },
+      //     {
+      //       image: AiService5,
+      //       title: 'Pattern Recognition',
+      //       description: 'Identify patterns in complex data for valuable insights.',
+      //     },
+      //   ],
+      // },
+      // {
+      //   subServiceId: 203,
+      //   subServiceName: 'Voice Assistants',
+      //   subServiceDetails: [
+      //     {
+      //       image: AiService6,
+      //       title: 'google assistant',
+      //       description: 'Interactive AI voice service for seamless user experiences.',
+      //     },
+      //     {
+      //       image: AiService7,
+      //       title: 'Amazon Alexa',
+      //       description: 'AI voice assistant enhancing smart living and convenience.',
+      //     },
+      //   ],
+      // },
+      // {
+      //   subServiceId: 204,
+      //   subServiceName: 'Robotic Process Automation',
+      //   subServiceDetails: [
+      //     {
+      //       image: AiService8,
+      //       title: 'Automated Workflows',
+      //       description: 'Efficiently automate repetitive tasks for enhanced productivity.',
+      //     },
+      //     {
+      //       image: AiService9,
+      //       title: 'Virtual Assistants',
+      //       description: 'AI-powered assistants to streamline and enhance daily tasks.',
+      //     },
+      //     {
+      //       image: AiService10,
+      //       title: 'robot',
+      //       description: 'Integrating AI for automating physical processes and tasks.',
+      //     },
+      //   ],
+      // },
     ],
     serviceFAQs: [
       {

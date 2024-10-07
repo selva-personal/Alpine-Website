@@ -1,7 +1,7 @@
 import gameImage from '../public/assets/images/home/game-development.jpg';
 import websiteImage from '../public/assets/images/home/web-dev.jpg';
 import softwareImage from '../public/assets/images/home/software-dev1.jpg';
-import serviceVideo from '../public/assets/images/home/service_Vid.webm';
+import serviceVideo from '../public/assets/images/home/service_Vid6.mp4';
 import appImage from '../public/assets/images/home/app-dev.jpg';
 import aiImage from '../public/assets/videos/ai-dev.jpg';
 

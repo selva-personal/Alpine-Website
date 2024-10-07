@@ -7,7 +7,7 @@ export const footerMenuItems = {
     { text: 'Infographics', href: '/' },
     { text: 'Career', href: '/' },
     { text: 'Contact Us', href: '/contact' },
-    { text: 'Privacy Policy', href: '/' },
+    { text: 'Privacy Policy', href: '/privacy-policy' },
   ],
   supportLinks: [
     { text: "FAQ's", href: '/faq' },
