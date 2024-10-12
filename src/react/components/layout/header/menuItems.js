@@ -111,21 +111,22 @@ export const headerMenuItems = [
     ],
   },
   */
-  // {
-  //   text: "Resources",
-  //   link: "blog",
-  //   dropdownMenu: [
-  //     { text: "Blog", link: "/blog" },
-  //     {
-  //       text: "Case Study",
-  //       link: "/blog/the-ever-expanding-horizons-of-web-development",
-  //     },
-  //     {
-  //       text: "Infographics",
-  //       link: "/",
-  //     },
-  //   ],
-  // },
+  {
+    text: "Resources",
+    link: "blog",
+    dropdownMenu: [
+      { text: "Blog", link: "/blog" },
+      {
+        text: "Case Study",
+        // link: "/blog/the-ever-expanding-horizons-of-web-development",
+        link: "/",
+      },
+      {
+        text: "Infographics",
+        link: "/",
+      },
+    ],
+  },
   // {
   //   text: 'Pages',
   //   link: '#',
