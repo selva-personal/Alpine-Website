@@ -23,6 +23,7 @@ import ScrollToTop from "./react/components/ScrollToTop.jsx";
 import HireModal from "./react/components/modals/HireModal.jsx";
 import PrivacyPage from "./react/app/(LayoutOther)/privacy-policy/page.jsx";
 import SingleJobPage from "./react/app/(LayoutOther)/career/[job]/page.jsx";
+import JobApplyModal from "./react/components/modals/JobApplyModal.jsx";
 
 function App() {
   return (
@@ -165,6 +166,7 @@ function LayoutWithHeader() {
       <ScrollToTop />
       <Footer />
       <HireModal />
+      <JobApplyModal />
     </>
   );
 }
