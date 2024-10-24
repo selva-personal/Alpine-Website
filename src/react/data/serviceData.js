@@ -12,13 +12,19 @@ import WebService3 from '../public/assets/images/service/web-dev/Anesthesia_2.jp
 import WebService4 from '../public/assets/images/service/web-dev/General_Surgery_2.jpeg';
 import WebService5 from '../public/assets/images/service/web-dev/corporate-web-development.png';
 import WebService6 from '../public/assets/images/service/web-dev/all-other-web-development.png';
+import WebService7 from '../public/assets/images/service/web-dev/all-other-web-development.png';
+import WebService8 from '../public/assets/images/service/web-dev/all-other-web-development.png';
+import WebService9 from '../public/assets/images/service/web-dev/all-other-web-development.png';
+import WebService10 from '../public/assets/images/service/web-dev/all-other-web-development.png';
+import WebService11 from '../public/assets/images/service/web-dev/IVR.png';
+import WebService12 from '../public/assets/images/service/web-dev/all-other-web-development.png';
 
 import AiService1 from '../public/assets/images/service/ai/physical.jpeg';
 import AiService2 from '../public/assets/images/service/ai/natural-language.png';
 import AiService3 from '../public/assets/images/service/ai/image-rec.png';
-import AiService4 from '../public/assets/images/service/ai/data.png';
+import AiService4 from '../public/assets/images/service/mobile-app-dev/MIPS_1.jpeg';
 import AiService5 from '../public/assets/images/service/ai/pattern-recognition.png';
-import AiService6 from '../public/assets/images/service/ai/google-assistant.png';
+import AiService6 from '../public/assets/images/service/mobile-app-dev/hedis_1.jpeg';
 import AiService7 from '../public/assets/images/service/ai/alexa.png';
 import AiService8 from '../public/assets/images/service/ai/automated.png';
 import AiService9 from '../public/assets/images/service/ai/vertual.png';
@@ -115,28 +121,88 @@ export const servicesData = [
       },
       // {
       //   subServiceId: 205,
-      //   subServiceName: 'Corporate Web Development',
+      //   subServiceName: 'Gastroenterology Surgery',
       //   subServiceDetails: [
       //     {
       //       image: WebService5,
-      //       title: 'Corporate Web Development',
+      //       title: 'Gastroenterology Surgery',
       //       description:
-      //         "Transform your corporate presence with TechWizard.'s expert Corporate Web Development services.",
+      //         "",
       //     },
       //   ],
       // },
       // {
       //   subServiceId: 206,
-      //   subServiceName: 'All others Web Development',
+      //   subServiceName: 'Orthopedic Surgery',
       //   subServiceDetails: [
       //     {
       //       image: WebService6,
-      //       title: 'All others Web Development',
+      //       title: 'Orthopedic Surgery',
       //       description:
-      //         'Revolutionize your digital presence with TechWizard. Elevate your web development experience with our cutting-edge solutions.',
+      //         '',
       //     },
       //   ],
       // },
+      // {
+      //   subServiceId: 207,
+      //   subServiceName: 'Pediatric',
+      //   subServiceDetails: [
+      //     {
+      //       image: WebService7,
+      //       title: 'Pediatric',
+      //       description:
+      //         '',
+      //     },
+      //   ],
+      // },
+      // {
+      //   subServiceId: 208,
+      //   subServiceName: 'Cardiology Surgery',
+      //   subServiceDetails: [
+      //     {
+      //       image: WebService8,
+      //       title: 'Cardiology Surgery',
+      //       description:
+      //         '',
+      //     },
+      //   ],
+      // },
+      // {
+      //   subServiceId: 209,
+      //   subServiceName: 'Vascular Surgery',
+      //   subServiceDetails: [
+      //     {
+      //       image: WebService9,
+      //       title: 'Vascular Surgery',
+      //       description:
+      //         '',
+      //     },
+      //   ],
+      // },
+      // {
+      //   subServiceId: 210,
+      //   subServiceName: 'Pulmonology Surgery',
+      //   subServiceDetails: [
+      //     {
+      //       image: WebService10,
+      //       title: 'Pulmonology Surgery',
+      //       description:
+      //         '',
+      //     },
+      //   ],
+      // },
+      {
+        subServiceId: 211,
+        subServiceName: 'IVR(Interventional Radiology)',
+        subServiceDetails: [
+          {
+            image: WebService11,
+            title: 'IVR(Interventional Radiology)',
+            description:
+              '',
+          },
+        ],
+      },
     ],
     serviceFAQs: [
       {
@@ -477,28 +543,28 @@ export const servicesData = [
           },
         ],
       },
-      {
-        subServiceId: 207,
-        subServiceName: 'MIPS',
-        subServiceDetails: [
-          {
-            image: AppService7,
-            title: 'MIPS',
-            description: `MIPS for best achievable reimbursement, streamlined reporting and better patient outcomes.`,
-          },
-        ],
-      },
-      {
-        subServiceId: 208,
-        subServiceName: 'HEDIS',
-        subServiceDetails: [
-          {
-            image: AppService8,
-            title: 'HEDIS',
-            description: `Use HEDIS metrics to improve quality of care, encourage improvements, and superior health outcomes.`,
-          },
-        ],
-      },
+      // {
+      //   subServiceId: 207,
+      //   subServiceName: 'MIPS',
+      //   subServiceDetails: [
+      //     {
+      //       image: AppService7,
+      //       title: 'MIPS',
+      //       description: `MIPS for best achievable reimbursement, streamlined reporting and better patient outcomes.`,
+      //     },
+      //   ],
+      // },
+      // {
+      //   subServiceId: 208,
+      //   subServiceName: 'HEDIS',
+      //   subServiceDetails: [
+      //     {
+      //       image: AppService8,
+      //       title: 'HEDIS',
+      //       description: `Use HEDIS metrics to improve quality of care, encourage improvements, and superior health outcomes.`,
+      //     },
+      //   ],
+      // },
       {
         subServiceId: 209,
         subServiceName: 'OASIS',
@@ -620,59 +686,59 @@ export const servicesData = [
       'Physician Quality Reporting is a Medicare program that financially rewards health professionals for reporting on certain quality measures. Information collected in the system will help improve patient care and outcomes. Such providers who fulfill the requirements of reporting may receive financial incentives, thereby relating compensation with the quality of care delivered in attempts to add continuous improvement in the healthcare provided.',
     serviceCategory: 'Physician Quality Reporting',
     subServices: [
+      // {
+      //   subServiceId: 201,
+      //   subServiceName: 'Physician Quality Reporting',
+      //   subServiceDetails: [
+      //     {
+      //       image: AiService1,
+      //       title: 'Physician Quality Reporting',
+      //       description: 'How Alpine Pro Health ensures accurate Physician Quality Reporting, enhancing compliance, reimbursement, and overall healthcare quality.',
+      //     },
+      //     // {
+      //     //   image: AiService2,
+      //     //   title: 'Natural Language Processing',
+      //     //   description: 'Interact with computers through human language understanding.',
+      //     // },
+      //     // {
+      //     //   image: AiService3,
+      //     //   title: 'Image Recognition',
+      //     //   description: "AI's visual comprehension for various applications.",
+      //     // },
+      //   ],
+      // },
       {
-        subServiceId: 201,
-        subServiceName: 'Physician Quality Reporting',
+        subServiceId: 202,
+        subServiceName: 'MIPS',
         subServiceDetails: [
           {
-            image: AiService1,
-            title: 'Physician Quality Reporting',
-            description: 'How Alpine Pro Health ensures accurate Physician Quality Reporting, enhancing compliance, reimbursement, and overall healthcare quality.',
+            image: AiService4,
+            title: 'MIPS',
+            description: '',
           },
           // {
-          //   image: AiService2,
-          //   title: 'Natural Language Processing',
-          //   description: 'Interact with computers through human language understanding.',
-          // },
-          // {
-          //   image: AiService3,
-          //   title: 'Image Recognition',
-          //   description: "AI's visual comprehension for various applications.",
+          //   image: AiService5,
+          //   title: 'Pattern Recognition',
+          //   description: 'Identify patterns in complex data for valuable insights.',
           // },
         ],
       },
-      // {
-      //   subServiceId: 202,
-      //   subServiceName: 'Data Analysis Tools',
-      //   subServiceDetails: [
-      //     {
-      //       image: AiService4,
-      //       title: 'Data Visualization',
-      //       description: 'Present insights visually for informed decision-making',
-      //     },
-      //     {
-      //       image: AiService5,
-      //       title: 'Pattern Recognition',
-      //       description: 'Identify patterns in complex data for valuable insights.',
-      //     },
-      //   ],
-      // },
-      // {
-      //   subServiceId: 203,
-      //   subServiceName: 'Voice Assistants',
-      //   subServiceDetails: [
-      //     {
-      //       image: AiService6,
-      //       title: 'google assistant',
-      //       description: 'Interactive AI voice service for seamless user experiences.',
-      //     },
-      //     {
-      //       image: AiService7,
-      //       title: 'Amazon Alexa',
-      //       description: 'AI voice assistant enhancing smart living and convenience.',
-      //     },
-      //   ],
-      // },
+      {
+        subServiceId: 203,
+        subServiceName: 'HEDIS',
+        subServiceDetails: [
+          {
+            image: AiService6,
+            title: 'HEDIS',
+            description: '',
+          },
+          // {
+          //   image: AiService7,
+          //   title: 'Amazon Alexa',
+          //   description: 'AI voice assistant enhancing smart living and convenience.',
+          // },
+        ],
+      },
       // {
       //   subServiceId: 204,
       //   subServiceName: 'Robotic Process Automation',

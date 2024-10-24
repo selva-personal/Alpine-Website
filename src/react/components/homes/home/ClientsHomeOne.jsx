@@ -1,11 +1,16 @@
 'use client';
 
 import Title from '../../common/Title';
-
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Keyboard } from 'swiper/modules';
 import { clientsData } from '../../../data/clientsData';
 import Client from './Client';
+
+// Import your images
+import image1 from '../../../public/assets/images/home/iso1.jpeg';
+import image2 from '../../../public/assets/images/home/iso2.jpeg';
+import image3 from '../../../public/assets/images/home/iso3.jpeg';
+import image4 from '../../../public/assets/images/home/hippa.jpeg';
 
 const ClientsSection = () => {
   return (
@@ -19,7 +24,7 @@ const ClientsSection = () => {
           titleBlack={false}
         />
         <p className="text-center text-xl -mt-6">
-          Our diverse clients includes large enterprises , small businesses, and startups. We are
+          Our diverse clients includes large enterprises, small businesses, and startups. We are
           dedicated to understand their unique needs and deliver tailored solutions for success. We
           take pride in our strong client relationships and look forward to many more.
         </p>
@@ -42,35 +47,27 @@ const ClientsSection = () => {
             1750: {
               slidesPerView: 5.5,
             },
-
             1450: {
               slidesPerView: 4.5,
             },
-
             1300: {
               slidesPerView: 4,
             },
-
             1100: {
               slidesPerView: 3.5,
             },
-
             967: {
               slidesPerView: 3,
             },
-
             785: {
               slidesPerView: 2.5,
             },
-
             667: {
               slidesPerView: 2,
             },
-
             467: {
               slidesPerView: 1.5,
             },
-
             390: {
               slidesPerView: 1.2,
             },
@@ -88,6 +85,30 @@ const ClientsSection = () => {
             ))}
           </ul>
         </Swiper>
+      </div>
+
+      {/* Image Section */}
+      <div className="image-section mt-10 flex justify-center gap-4">
+        <img
+          src={image1}
+          alt="Client Logo 1"
+          className="rounded-full w-30 h-24 object-cover"
+        />
+        <img
+          src={image2}
+          alt="Client Logo 2"
+          className="rounded-full w-30 h-24 object-cover"
+        />
+        <img
+          src={image3}
+          alt="Client Logo 3"
+          className="rounded-full w-30 h-24 object-cover"
+        />
+        <img
+          src={image4}
+          alt="Client Logo 4"
+          className="rounded-full w-34 h-24 object-cover"
+        />
       </div>
       {/* Our Clients END */}
     </section>
