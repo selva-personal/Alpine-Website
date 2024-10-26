@@ -1,16 +1,16 @@
-'use client';
+"use client";
 
-import Title from '../../common/Title';
-import { Swiper, SwiperSlide } from 'swiper/react';
-import { Autoplay, Keyboard } from 'swiper/modules';
-import { clientsData } from '../../../data/clientsData';
-import Client from './Client';
+import Title from "../../common/Title";
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Autoplay, Keyboard } from "swiper/modules";
+import { clientsData } from "../../../data/clientsData";
+import Client from "./Client";
 
 // Import your images
-import image1 from '../../../public/assets/images/home/iso1.jpeg';
-import image2 from '../../../public/assets/images/home/iso2.jpeg';
-import image3 from '../../../public/assets/images/home/iso3.jpeg';
-import image4 from '../../../public/assets/images/home/hippa.jpeg';
+import image1 from "../../../public/assets/images/home/iso1.jpeg";
+import image2 from "../../../public/assets/images/home/iso2.jpeg";
+import image3 from "../../../public/assets/images/home/iso3.jpeg";
+import image4 from "../../../public/assets/images/home/hippa.jpeg";
 
 const ClientsSection = () => {
   return (
@@ -24,9 +24,10 @@ const ClientsSection = () => {
           titleBlack={false}
         />
         <p className="text-center text-xl -mt-6">
-          Our diverse clients includes large enterprises, small businesses, and startups. We are
-          dedicated to understand their unique needs and deliver tailored solutions for success. We
-          take pride in our strong client relationships and look forward to many more.
+          Our diverse clients includes large enterprises, small businesses, and
+          startups. We are dedicated to understand their unique needs and
+          deliver tailored solutions for success. We take pride in our strong
+          client relationships and look forward to many more.
         </p>
       </div>
 
@@ -88,28 +89,30 @@ const ClientsSection = () => {
       </div>
 
       {/* Image Section */}
-      <div className="image-section mt-10 flex justify-center gap-4">
+      <div className="image-section mt-10 flex flex-wrap justify-center gap-2 md:gap-4">
         <img
           src={image1}
           alt="Client Logo 1"
-          className="rounded-full w-30 h-24 object-cover"
+          className="rounded-full w-20 h-20 sm:w-24 sm:h-24 md:w-30 md:h-30 object-cover"
         />
         <img
           src={image2}
           alt="Client Logo 2"
-          className="rounded-full w-30 h-24 object-cover"
+          className="rounded-full w-20 h-20 sm:w-24 sm:h-24 md:w-30 md:h-30 object-cover"
         />
         <img
           src={image3}
           alt="Client Logo 3"
-          className="rounded-full w-30 h-24 object-cover"
+          className="rounded-full w-20 h-20 sm:w-24 sm:h-24 md:w-30 md:h-30 object-cover"
         />
         <img
           src={image4}
           alt="Client Logo 4"
-          className="rounded-full w-34 h-24 object-cover"
+          className="rounded-full w-20 h-20 sm:w-24 sm:h-24 md:w-30 md:h-30 object-cover"
+          style={{ width: "100px", height: "100px", overflow: "visible" }}
         />
       </div>
+
       {/* Our Clients END */}
     </section>
   );

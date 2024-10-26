@@ -119,78 +119,6 @@ export const servicesData = [
           },
         ],
       },
-      // {
-      //   subServiceId: 205,
-      //   subServiceName: 'Gastroenterology Surgery',
-      //   subServiceDetails: [
-      //     {
-      //       image: WebService5,
-      //       title: 'Gastroenterology Surgery',
-      //       description:
-      //         "",
-      //     },
-      //   ],
-      // },
-      // {
-      //   subServiceId: 206,
-      //   subServiceName: 'Orthopedic Surgery',
-      //   subServiceDetails: [
-      //     {
-      //       image: WebService6,
-      //       title: 'Orthopedic Surgery',
-      //       description:
-      //         '',
-      //     },
-      //   ],
-      // },
-      // {
-      //   subServiceId: 207,
-      //   subServiceName: 'Pediatric',
-      //   subServiceDetails: [
-      //     {
-      //       image: WebService7,
-      //       title: 'Pediatric',
-      //       description:
-      //         '',
-      //     },
-      //   ],
-      // },
-      // {
-      //   subServiceId: 208,
-      //   subServiceName: 'Cardiology Surgery',
-      //   subServiceDetails: [
-      //     {
-      //       image: WebService8,
-      //       title: 'Cardiology Surgery',
-      //       description:
-      //         '',
-      //     },
-      //   ],
-      // },
-      // {
-      //   subServiceId: 209,
-      //   subServiceName: 'Vascular Surgery',
-      //   subServiceDetails: [
-      //     {
-      //       image: WebService9,
-      //       title: 'Vascular Surgery',
-      //       description:
-      //         '',
-      //     },
-      //   ],
-      // },
-      // {
-      //   subServiceId: 210,
-      //   subServiceName: 'Pulmonology Surgery',
-      //   subServiceDetails: [
-      //     {
-      //       image: WebService10,
-      //       title: 'Pulmonology Surgery',
-      //       description:
-      //         '',
-      //     },
-      //   ],
-      // },
       {
         subServiceId: 211,
         subServiceName: 'IVR(Interventional Radiology)',
@@ -543,28 +471,6 @@ export const servicesData = [
           },
         ],
       },
-      // {
-      //   subServiceId: 207,
-      //   subServiceName: 'MIPS',
-      //   subServiceDetails: [
-      //     {
-      //       image: AppService7,
-      //       title: 'MIPS',
-      //       description: `MIPS for best achievable reimbursement, streamlined reporting and better patient outcomes.`,
-      //     },
-      //   ],
-      // },
-      // {
-      //   subServiceId: 208,
-      //   subServiceName: 'HEDIS',
-      //   subServiceDetails: [
-      //     {
-      //       image: AppService8,
-      //       title: 'HEDIS',
-      //       description: `Use HEDIS metrics to improve quality of care, encourage improvements, and superior health outcomes.`,
-      //     },
-      //   ],
-      // },
       {
         subServiceId: 209,
         subServiceName: 'OASIS',
@@ -615,67 +521,67 @@ export const servicesData = [
     serviceName: 'Revenue Cycle Management',
     serviceImage: DigitalAgencyImage,
     serviceDescription:
-      "AlpineProHealth offers comprehensive revenue cycle management services to help create efficiency and improvement in the financial performance of healthcare providers. The company's revenue cycle management services include end-to-end activities from patient registration and eligibility verification to coding, billing, and claim management. With state-of-the-art technology and application of industry-leading practices, the firm ensures that claims are submitted correctly and on time, reducing as much as possible denials and ensuring maximum recovery.",
+      "At Alpine Pro Health, we enhance Revenue Cycle Management (RCM) through a streamlined process led by our efficient coders. Our services include appointment scheduling, patient registration, and thorough eligibility verification. We conduct utilization reviews and manage referrals and authorizations, ensuring accurate coding and billing. Charge posting, claim submissions, and clearing house denials are handled meticulously. Our denial management, secondary filing, and accounts receivable processes, combined with effective patient billing and collections, ensure optimal revenue flow in today's complex healthcare landscape.",
       serviceCategory: 'Revenue Cycle Management',
     subServices: [
-      {
-        subServiceId: 201,
-        subServiceName: 'Graphics design',
-        subServiceDetails: [
-          {
-            image: DigitalService1,
-            title: 'id card',
-            description: 'Distinct ID card design for personal and professional use.',
-          },
-          {
-            image: DigitalService2,
-            title: 'logo design',
-            description: 'Crafting unique and impactful logos for brand identity.',
-          },
-          {
-            image: DigitalService3,
-            title: 't-Shirt design',
-            description: 'Creating engaging t-shirt designs for various occasions.',
-          },
-        ],
-      },
-      {
-        subServiceId: 202,
-        subServiceName: 'wordpress development',
-        subServiceDetails: [
-          {
-            image: DigitalService4,
-            title: 'Custom Theme Development',
-            description:
-              'Craft unique, branded WordPress themes for a distinct website look and feel tailored to your needs.',
-          },
-          {
-            image: DigitalService5,
-            title: 'Plugin Development',
-            description:
-              'Build custom WordPress plugins for exclusive website functionalities and integrations.',
-          },
-        ],
-      },
+      // {
+      //   subServiceId: 201,
+      //   subServiceName: 'RCM',
+      //   subServiceDetails: [
+      //     {
+      //       image: DigitalService1,
+      //       title: 'RCM',
+      //       description: '',
+      //     },
+      //     // {
+      //     //   image: DigitalService2,
+      //     //   title: 'logo design',
+      //     //   description: 'Crafting unique and impactful logos for brand identity.',
+      //     // },
+      //     // {
+      //     //   image: DigitalService3,
+      //     //   title: 't-Shirt design',
+      //     //   description: 'Creating engaging t-shirt designs for various occasions.',
+      //     // },
+      //   ],
+      // },
+    //   {
+    //     subServiceId: 202,
+    //     subServiceName: 'wordpress development',
+    //     subServiceDetails: [
+    //       {
+    //         image: DigitalService4,
+    //         title: 'Custom Theme Development',
+    //         description:
+    //           'Craft unique, branded WordPress themes for a distinct website look and feel tailored to your needs.',
+    //       },
+    //       {
+    //         image: DigitalService5,
+    //         title: 'Plugin Development',
+    //         description:
+    //           'Build custom WordPress plugins for exclusive website functionalities and integrations.',
+    //       },
+    //     ],
+    //   },
 
-      {
-        subServiceId: 204,
-        subServiceName: 'DGM (Digital Marketing)',
-        subServiceDetails: [
-          {
-            image: DigitalService6,
-            title: 'SEO (Search Engine Optimization)',
-            description:
-              'Enhance website visibility on search engines and boost organic traffic through on-page and off-page optimization.',
-          },
-          {
-            image: DigitalService7,
-            title: 'SMM (Social Media Marketing)',
-            description:
-              'Build a strong online presence, engage with the audience, and promote your brand through various social media platforms.',
-          },
-        ],
-      },
+    //   {
+    //     subServiceId: 204,
+    //     subServiceName: 'DGM (Digital Marketing)',
+    //     subServiceDetails: [
+    //       {
+    //         image: DigitalService6,
+    //         title: 'SEO (Search Engine Optimization)',
+    //         description:
+    //           'Enhance website visibility on search engines and boost organic traffic through on-page and off-page optimization.',
+    //       },
+    //       {
+    //         image: DigitalService7,
+    //         title: 'SMM (Social Media Marketing)',
+    //         description:
+    //           'Build a strong online presence, engage with the audience, and promote your brand through various social media platforms.',
+    //       },
+    //     ],
+    //   },
     ],
   },
   {
