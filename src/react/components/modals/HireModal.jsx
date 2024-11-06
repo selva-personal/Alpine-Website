@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { LoadingButton } from "../../components/Button";
 import Input, { Textarea } from "../../components/Input";
 import Checkbox from "../../components/Checkbox";
-import Select from "../../components/Select";
+// import Select from "../../components/Select";
 import useSticky from "../../hooks/useSticky";
 import { useModal } from "../../context/ModalContext";
 import { twMerge } from "tailwind-merge";
@@ -10,15 +10,15 @@ import { MdClose } from "react-icons/md";
 import { FaRegPaperPlane } from "react-icons/fa";
 import { AiOutlineCloudUpload } from "react-icons/ai";
 import ThumbsUp from "../../public/assets/images/career/thumbs-up.png";
-
+import Swal from "sweetalert2";
 function HireModal() {
-  const budgetOptions = [
-    { value: "just got started", label: "Just got started" },
-    { value: "25k - 75k", label: "25k - 75k" },
-    { value: "75k - 150k", label: "75k - 150k" },
-    { value: "150k - 300k", label: "150k - 300k" },
-    { value: "300k+", label: "300k+" },
-  ];
+  // const budgetOptions = [
+  //   { value: "just got started", label: "Just got started" },
+  //   { value: "25k - 75k", label: "25k - 75k" },
+  //   { value: "75k - 150k", label: "75k - 150k" },
+  //   { value: "150k - 300k", label: "150k - 300k" },
+  //   { value: "300k+", label: "300k+" },
+  // ];
 
   const findOptions = [
     { value: "google search", label: "Google Search" },
@@ -30,10 +30,11 @@ function HireModal() {
     { value: "other", label: "Other" },
   ];
 
-  const defaultOpt = {
-    value: "",
-    label: "Please Select",
-  };
+  // const defaultOpt = {
+  //   value: "",
+  //   label: "Please Select",
+  // };
+
   const initialData = {
     firstName: "",
     lastName: "",
@@ -42,17 +43,19 @@ function HireModal() {
     company: "",
     website: "",
     message: "",
-    budget: "",
-    findOption: "",
-    businessClassifications: [],
-    lookingFor: [],
-    file: null,
+    message2: "",
+    businessClassification: [],
+    file: "",
+    // budget: "",
+    // findOption: "",
+    // lookingFor: [],
   };
 
-  const [budgetSelect, setBudgetSelect] = useState("");
-  const [findSelect, setFindSelect] = useState("");
-  const [businessClassification, setBusinessClassification] = useState([]);
-  const [lookingFor, setLookingFor] = useState([]);
+  // const [budgetSelect, setBudgetSelect] = useState("");
+  // const [findSelect, setFindSelect] = useState("");
+  // const [businessClassification, setBusinessClassification] = useState([]);
+  // const [lookingFor, setLookingFor] = useState([]);
+  const [formData, setFormData] = useState(initialData);
   const [file, setFile] = useState(null);
   const [previewImg, setPreviewImg] = useState(null);
   const [disabled, setDisabled] = useState(true);
@@ -61,8 +64,6 @@ function HireModal() {
 
   const { sticky } = useSticky(300);
   const { isModalOpen, setIsModalOpen } = useModal();
-  const [formData, setFormData] = useState(initialData);
-
   const formRef = useRef(null);
 
   const handleFormChange = (e) => {
@@ -70,47 +71,75 @@ function HireModal() {
   };
 
   const handleClassificationCheckboxChange = (e) => {
-    if (e.target.checked) {
-      setBusinessClassification((prevValues) => [
-        ...prevValues,
-        e.target.value,
-      ]);
-    } else {
-      setBusinessClassification((prevValues) =>
-        prevValues.filter((value) => value !== e.target.value)
-      );
-    }
-  };
+    const updatedClassifications = e.target.checked
+      ? [...formData.businessClassification, e.target.value]
+      : formData.businessClassification.filter((val) => val !== e.target.value);
 
-  const handleLookingForCheckboxChange = (e) => {
-    if (e.target.checked) {
-      setLookingFor((prevValues) => [...prevValues, e.target.value]);
-    } else {
-      setLookingFor((prevValues) =>
-        prevValues.filter((value) => value !== e.target.value)
-      );
-    }
+    setFormData({
+      ...formData,
+      businessClassification: updatedClassifications,
+    });
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    // ADD YOUR FORM SUBMISSION FUNCTIONALITY HERE
+    setLoading(true);
+
+    const data = new FormData();
+    Object.entries(formData).forEach(([key, value]) => {
+      if (value) data.append(key, value);
+    });
+    if (file) data.append("file", file);
+
+    try {
+      const response = await fetch(
+        "https://jsonplaceholder.typicode.com/posts",
+        {
+          method: "POST",
+          body: data,
+        }
+      );
+
+      if (!response.ok) throw new Error("Network response was not ok");
+
+      await response.json();
+      setSuccessSubmitted(true);
+      Swal.fire({
+        title: "Success!",
+        text: "Your application has been submitted successfully.",
+        icon: "success",
+        confirmButtonText: "OK",
+      });
+    } catch (error) {
+      Swal.fire({
+        title: "Error!",
+        text: error.message || "Something went wrong. Please try again.",
+        icon: "error",
+        confirmButtonText: "OK",
+      });
+    } finally {
+      setLoading(false);
+    }
   };
 
   const handleClose = () => {
-    formRef?.current?.reset();
+    formRef.current?.reset();
     setPreviewImg(null);
     setSuccessSubmitted(false);
     setIsModalOpen(false);
   };
 
   useEffect(() => {
-    if (formData.firstName && formData.number && formData.email) {
-      setDisabled(false);
-    } else {
-      setDisabled(true);
-    }
+    setDisabled(!(formData.firstName && formData.number && formData.email));
   }, [formData]);
+
+  useEffect(() => {
+    if (file) {
+      const reader = new FileReader();
+      reader.onload = () => setPreviewImg(reader.result);
+      reader.readAsDataURL(file);
+    }
+  }, [file]);
 
   return (
     <div>
@@ -276,100 +305,23 @@ function HireModal() {
                   onChange={handleFormChange}
                 />
 
-                {/* SELECT INPUTS */}
-                {/* <Select
-                  id="budget"
-                  label="Estimated Budget"
-                  options={budgetOptions}
-                  value={budgetSelect}
-                  onChange={(e) => setBudgetSelect(e.target.value)}
-                />
-
-                <Select
-                  id="findOption"
-                  label="How did you find us?"
-                  options={findOptions}
-                  value={findSelect}
-                  onChange={(e) => setFindSelect(e.target.value)}
-                /> */}
-
                 {/* CHECKBOXES */}
                 <div className="flex gap-4 mt-4">
                   <div className="flex flex-col gap-2">
                     <label className="font-bold">
                       Business Classifications
                     </label>
-                    <Checkbox
-                      id="business1"
-                      value="googleSearch"
-                      label="Google Search"
-                      onChange={handleClassificationCheckboxChange}
-                    />
-                    <Checkbox
-                      id="business2"
-                      value="linkedin"
-                      label="Linkedin"
-                      onChange={handleClassificationCheckboxChange}
-                    />
-                    <Checkbox
-                      id="business3"
-                      value="clutch"
-                      label="Clutch"
-                      onChange={handleClassificationCheckboxChange}
-                    />
-                    <Checkbox
-                      id="business4"
-                      value="upcity"
-                      label="Upcity"
-                      onChange={handleClassificationCheckboxChange}
-                    />
-                    <Checkbox
-                      id="business5"
-                      value="facebookAd"
-                      label="Facebook Ad"
-                      onChange={handleClassificationCheckboxChange}
-                    />
-                    <Checkbox
-                      id="business6"
-                      value="referral"
-                      label="Referral"
-                      onChange={handleClassificationCheckboxChange}
-                    />
-                    <Checkbox
-                      id="business4"
-                      value="other"
-                      label="Other"
-                      onChange={handleClassificationCheckboxChange}
-                    />
+                    <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mt-4">
+                      {findOptions.map((option) => (
+                        <Checkbox
+                          key={option.value}
+                          value={option.value}
+                          label={option.label}
+                          onChange={handleClassificationCheckboxChange}
+                        />
+                      ))}
+                    </div>
                   </div>
-
-                  {/* <div className="flex flex-col gap-2">
-                    <label className="font-bold">Looking For</label>
-                    <Checkbox
-                      id="looking1"
-                      value="webDesign"
-                      label="Web Design"
-                      onChange={handleLookingForCheckboxChange}
-                    />
-                    <Checkbox
-                      id="looking2"
-                      value="digitalMarketing"
-                      label="Digital Marketing"
-                      onChange={handleLookingForCheckboxChange}
-                    />
-                    <Checkbox
-                      id="looking3"
-                      value="appDevelopment"
-                      label="App Development"
-                      onChange={handleLookingForCheckboxChange}
-                    />
-                    <Checkbox
-                      id="looking4"
-                      value="seo"
-                      label="SEO"
-                      onChange={handleLookingForCheckboxChange}
-                    />
-                  </div> */}
                 </div>
 
                 {/* FILE UPLOAD */}

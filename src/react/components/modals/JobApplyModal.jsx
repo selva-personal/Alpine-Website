@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { MultiSelect } from "react-multi-select-component";
 import { twMerge } from "tailwind-merge";
-
+import Swal from "sweetalert2";
 import Input, { Textarea } from "../../components/Input";
 import { LoadingButton } from "../../components/Button";
 import { useModal } from "../../context/ModalContext";
@@ -97,7 +97,6 @@ function JobApplyModal() {
     setLoading(true);
 
     try {
-      // Assuming you want to submit the form via an API
       const formDataToSend = new FormData();
       formDataToSend.append("fullName", formData.fullName);
       formDataToSend.append("email", formData.email);
@@ -106,31 +105,53 @@ function JobApplyModal() {
       formDataToSend.append("expectedSalary", formData.expectedSalary);
       formDataToSend.append("noticePeriod", noticePeriod);
       formDataToSend.append("yearExperience", yearExperience);
-      formDataToSend.append("skills", selectSkills.map((skill) => skill.value).join(","));
+      formDataToSend.append(
+        "skills",
+        selectSkills.map((skill) => skill.value).join(",")
+      );
       formDataToSend.append("portfolio", formData.portfolio);
       formDataToSend.append("coverLetter", formData.coverLetter);
       formDataToSend.append("yourMessage", formData.yourMessage);
       formDataToSend.append("resume", file);
 
-      // Example fetch request to your server
-      const response = await fetch("/api/job-apply", {
-        method: "POST",
-        body: formDataToSend,
-      });
+      const response = await fetch(
+        "https://jsonplaceholder.typicode.com/posts",
+        {
+          method: "POST",
+          body: formDataToSend,
+        }
+      );
 
       if (response.ok) {
         setSuccessSubmitted(true);
         formRef.current.reset();
+
+        Swal.fire({
+          icon: "success",
+          title: "Form submitted successfully!",
+          text: "Your application has been submitted.",
+        });
       } else {
         console.error("Error submitting form");
+
+        Swal.fire({
+          icon: "error",
+          title: "Oops...",
+          text: "Something went wrong, please try again later.",
+        });
       }
     } catch (error) {
       console.error("Submission error", error);
+
+      Swal.fire({
+        icon: "error",
+        title: "Oops...",
+        text: "Something went wrong, please try again later.",
+      });
     } finally {
       setLoading(false);
     }
   };
-
 
   const handleClose = () => {
     formRef?.current?.reset();
@@ -156,6 +177,14 @@ function JobApplyModal() {
       setDisabled(true);
     }
   }, [formData, noticePeriod, yearExperience, selectSkills, file]);
+
+  useEffect(() => {
+    if (file) {
+      const reader = new FileReader();
+      reader.onload = () => setPreviewImg(reader.result);
+      reader.readAsDataURL(file);
+    }
+  }, [file]);
 
   return (
     <div>
@@ -351,44 +380,37 @@ function JobApplyModal() {
                   />
                 </div>
 
-                 {/* Resume Upload Section */}
-          <div className="flex flex-col justify-center w-full">
-            <label htmlFor="resume" className="mb-4 text-xl">
-              Resume <span className="text-red-500">*</span>
-            </label>
-            <label
-              htmlFor="file"
-              className="flex flex-col items-center justify-center w-full h-32 border-2 border-gray-300 border-dashed rounded-lg cursor-pointer bg-gray-50 hover:bg-gray-100"
-            >
-              <div className="flex flex-col items-center justify-center p-6">
-                <svg
-                  stroke="currentColor"
-                  fill="currentColor"
-                  strokeWidth="0"
-                  viewBox="0 0 1024 1024"
-                  className="text-4xl text-gray-500"
-                  height="1em"
-                  width="1em"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path d="M518.3 459a8 8 0 0 0-12.6 0l-112 141.7a7.98 7.98 0 0 0 6.3 12.9h73.9V856c0 4.4 3.6 8 8 8h60c4.4 0 8-3.6 8-8V613.7H624c6.7 0 10.4-7.7 6.3-12.9L518.3 459z"></path>
-                  <path d="M811.4 366.7C765.6 245.9 648.9 160 512.2 160S258.8 245.8 213 366.6C127.3 389.1 64 467.2 64 560c0 110.5 89.5 200 199.9 200H304c4.4 0 8-3.6 8-8v-60c0-4.4-3.6-8-8-8h-40.1c-33.7 0-65.4-13.4-89-37.7-23.5-24.2-36-56.8-34.9-90.6.9-26.4 9.9-51.2 26.2-72.1 16.7-21.3 40.1-36.8 66.1-43.7l37.9-9.9 13.9-36.6c8.6-22.8 20.6-44.1 35.7-63.4a245.6 245.6 0 0 1 52.4-49.9c41.1-28.9 89.5-44.2 140-44.2s98.9 15.3 140 44.2c19.9 14 37.5 30.8 52.4 49.9 15.1 19.3 27.1 40.7 35.7 63.4l13.8 36.5 37.8 10C846.1 454.5 884 503.8 884 560c0 33.1-12.9 64.3-36.3 87.7a123.07 123.07 0 0 1-87.6 36.3H720c-4.4 0-8 3.6-8 8v60c0 4.4 3.6 8 8 8h40.1C870.5 760 960 670.5 960 560c0-92.7-63.1-170.7-148.6-193.3z"></path>
-                </svg>
-                <p className="mb-2 text-sm text-gray-500">
-                  <span className="font-semibold">Click to Upload</span> (MAX. 10MB)
-                </p>
-                <input
-                  id="file"
-                  type="file"
-                  className="hidden"
-                  name="file"
-                  accept=".pdf,.doc,.docx"
-                  onChange={handleFileChange}
-                  required
-                />
-              </div>
-            </label>
-          </div>
+                {/* Resume Upload Section */}
+                <div className="mt-4">
+                  <label className="block mb-2 font-bold">
+                    Upload Resume (Optional)
+                  </label>
+                  <div className="flex items-center gap-4">
+                    <input
+                      htmlFor="resume"
+                      type="file"
+                      id="resume"
+                      onChange={handleFileChange}
+                      className="hidden"
+                    />
+                    <label
+                      htmlFor="resume"
+                      className="flex items-center cursor-pointer bg-gray-100 p-3 rounded-lg border border-gray-300"
+                    >
+                      <BsFileEarmarkFill className="mr-2 text-primary" />
+                      Upload Resume
+                    </label>
+                    {previewImg && (
+                      <div className="mt-2">
+                        <img
+                          src={previewImg}
+                          alt="File Preview"
+                          className="w-32 h-32 object-cover rounded-lg"
+                        />
+                      </div>
+                    )}
+                  </div>
+                </div>
 
                 {/* SUBMIT BUTTON */}
                 <div className="flex items-center gap-8 justify-between mt-5">

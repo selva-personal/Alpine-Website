@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import swal from "sweetalert2";
 import Input, { Textarea } from "../Input";
 import Select from "../Select";
 
@@ -23,26 +24,6 @@ const ContactForm = () => {
     department: "",
   });
 
-  /*
-  useEffect(() => {
-    fetch("https://jsonplaceholder.typicode.com/posts/1/comments")
-      .then((response) => response.json())
-      .then((data) => {
-        if (data && data.length > 0) {
-          const firstComment = data[0];
-          setFormData((prevData) => ({
-            ...prevData,
-            name: firstComment.name,
-            email: firstComment.email,
-            subject: firstComment.id,
-            message: firstComment.body,
-          }));
-        }
-      })
-      .catch((error) => console.error("Error fetching data:", error));
-  }, []);
-*/
-
   const sendEmail = (e) => {
     e.preventDefault();
 
@@ -63,6 +44,14 @@ const ContactForm = () => {
       .then((response) => response.json())
       .then((data) => {
         console.log("Success:", data);
+
+        swal.fire({
+          title: "Success!",
+          text: "Your message has been sent.",
+          icon: "success",
+          confirmButtonText: "OK",
+        });
+
         setFormData({
           name: "",
           email: "",
@@ -74,6 +63,13 @@ const ContactForm = () => {
       })
       .catch((error) => {
         console.error("Error:", error);
+
+        swal.fire({
+          title: "Error!",
+          text: "There was a problem sending your message. Please try again.",
+          icon: "error",
+          confirmButtonText: "OK",
+        });
       });
   };
 
@@ -84,6 +80,7 @@ const ContactForm = () => {
       [id]: value,
     }));
   };
+
   const handleSelectChange = (e) => {
     const { value } = e.target;
     setDepartmentSelect(value);
