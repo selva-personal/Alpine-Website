@@ -26,32 +26,30 @@ const ContactForm = () => {
 
   const sendEmail = (e) => {
     e.preventDefault();
-
-    const url = "https://jsonplaceholder.typicode.com/posts";
-
+  
+    const url = `https://alpineprohealth.com/sharmi/send_email2.php?email=${(formData.email)}&subject=${encodeURIComponent(formData.subject)}&message=${encodeURIComponent(formData.message)}&department=${encodeURIComponent(formData.department)}&name=${encodeURIComponent(formData.name)}`;
     fetch(url, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({
-        title: formData.subject,
-        body: formData.message,
-        userId: formData.email,
-        department: formData.department,
-      }),
     })
-      .then((response) => response.json())
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error("Network response was not ok");
+        }
+        return response.json();
+      })
       .then((data) => {
         console.log("Success:", data);
-
+  
         swal.fire({
           title: "Success!",
           text: "Your message has been sent.",
           icon: "success",
           confirmButtonText: "OK",
         });
-
+  
         setFormData({
           name: "",
           email: "",
@@ -63,7 +61,7 @@ const ContactForm = () => {
       })
       .catch((error) => {
         console.error("Error:", error);
-
+  
         swal.fire({
           title: "Error!",
           text: "There was a problem sending your message. Please try again.",
@@ -72,6 +70,7 @@ const ContactForm = () => {
         });
       });
   };
+  
 
   const handleChange = (e) => {
     const { id, value } = e.target;
