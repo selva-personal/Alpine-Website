@@ -59,6 +59,7 @@ function JobApplyModal() {
     portfolio: "",
     coverLetter: "",
     yourMessage: "",
+    
   };
 
   const [selectSkills, setSelectSkills] = useState([]);
@@ -95,7 +96,7 @@ function JobApplyModal() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
-
+  
     try {
       const formDataToSend = new FormData();
       formDataToSend.append("fullName", formData.fullName);
@@ -113,19 +114,18 @@ function JobApplyModal() {
       formDataToSend.append("coverLetter", formData.coverLetter);
       formDataToSend.append("yourMessage", formData.yourMessage);
       formDataToSend.append("resume", file);
-
+  
       const response = await fetch(
-        "https://jsonplaceholder.typicode.com/posts",
+        `https://alpineprohealth.com/sharmi/apply_form.php?fullName=${encodeURIComponent(formData.fullName)}&email=${(formData.email)}&number=${encodeURIComponent(formData.number)}&currentSalary=${encodeURIComponent(formData.currentSalary)}&expectedSalary=${encodeURIComponent(formData.expectedSalary)}&noticePeriod=${encodeURIComponent(noticePeriod)}&yearExperience=${encodeURIComponent(yearExperience)}&skills=${encodeURIComponent(selectSkills.map((skill) => skill.value).join(","))}&portfolio=${encodeURIComponent(formData.portfolio)}&coverLetter=${encodeURIComponent(formData.coverLetter)}&yourMessage=${encodeURIComponent(formData.yourMessage)}`,
         {
-          method: "POST",
-          body: formDataToSend,
+          method: "GET",
         }
       );
-
+  
       if (response.ok) {
         setSuccessSubmitted(true);
         formRef.current.reset();
-
+  
         Swal.fire({
           icon: "success",
           title: "Form submitted successfully!",
@@ -133,7 +133,7 @@ function JobApplyModal() {
         });
       } else {
         console.error("Error submitting form");
-
+  
         Swal.fire({
           icon: "error",
           title: "Oops...",
@@ -142,7 +142,7 @@ function JobApplyModal() {
       }
     } catch (error) {
       console.error("Submission error", error);
-
+  
       Swal.fire({
         icon: "error",
         title: "Oops...",
@@ -152,6 +152,7 @@ function JobApplyModal() {
       setLoading(false);
     }
   };
+  
 
   const handleClose = () => {
     formRef?.current?.reset();
