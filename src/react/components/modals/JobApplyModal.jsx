@@ -59,7 +59,8 @@ function JobApplyModal() {
     portfolio: "",
     coverLetter: "",
     yourMessage: "",
-    
+    resumeFileName: "",
+    resumeFile: null,
   };
 
   const [selectSkills, setSelectSkills] = useState([]);
@@ -81,51 +82,63 @@ function JobApplyModal() {
 
   const handleFileChange = (e) => {
     const uploadedFile = e.target.files[0];
-    setFile(uploadedFile);
-
-    // Optionally set file preview if image or supported type
-    if (uploadedFile && uploadedFile.type.startsWith("image/")) {
-      const reader = new FileReader();
-      reader.onload = () => {
-        setPreviewImg(reader.result);
-      };
-      reader.readAsDataURL(uploadedFile);
+    if (uploadedFile) {
+      if (uploadedFile.size > 5 * 1024 * 1024) {
+        Swal.fire({
+          icon: "error",
+          title: "File size too large",
+          text: "Please upload a file smaller than 5MB.",
+        });
+        return;
+      }
+      if (!["image/png", "image/jpeg"].includes(uploadedFile.type)) {
+        Swal.fire({
+          icon: "error",
+          title: "Invalid file type",
+          text: "Only images (PNG, JPG) are allowed.",
+        });
+        return;
+      }
+      setFile(uploadedFile);
     }
   };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setLoading(true);
-  
+
+    const formDataToSend = new FormData();
+    formDataToSend.append("fullName", formData.fullName);
+    formDataToSend.append("email", formData.email);
+    formDataToSend.append("number", formData.number);
+    formDataToSend.append("currentSalary", formData.currentSalary);
+    formDataToSend.append("expectedSalary", formData.expectedSalary);
+    formDataToSend.append("noticePeriod", noticePeriod);
+    formDataToSend.append("yearExperience", yearExperience);
+    formDataToSend.append(
+      "skills",
+      selectSkills.map((skill) => skill.value).join(",")
+    );
+    formDataToSend.append("portfolio", formData.portfolio);
+    formDataToSend.append("coverLetter", formData.coverLetter);
+    formDataToSend.append("yourMessage", formData.yourMessage);
+
+    if (file) {
+      formDataToSend.append("resume", file); 
+    }
+
     try {
-      const formDataToSend = new FormData();
-      formDataToSend.append("fullName", formData.fullName);
-      formDataToSend.append("email", formData.email);
-      formDataToSend.append("number", formData.number);
-      formDataToSend.append("currentSalary", formData.currentSalary);
-      formDataToSend.append("expectedSalary", formData.expectedSalary);
-      formDataToSend.append("noticePeriod", noticePeriod);
-      formDataToSend.append("yearExperience", yearExperience);
-      formDataToSend.append(
-        "skills",
-        selectSkills.map((skill) => skill.value).join(",")
-      );
-      formDataToSend.append("portfolio", formData.portfolio);
-      formDataToSend.append("coverLetter", formData.coverLetter);
-      formDataToSend.append("yourMessage", formData.yourMessage);
-      formDataToSend.append("resume", file);
-  
       const response = await fetch(
-        `https://alpineprohealth.com/sharmi/apply_form.php?fullName=${encodeURIComponent(formData.fullName)}&email=${(formData.email)}&number=${encodeURIComponent(formData.number)}&currentSalary=${encodeURIComponent(formData.currentSalary)}&expectedSalary=${encodeURIComponent(formData.expectedSalary)}&noticePeriod=${encodeURIComponent(noticePeriod)}&yearExperience=${encodeURIComponent(yearExperience)}&skills=${encodeURIComponent(selectSkills.map((skill) => skill.value).join(","))}&portfolio=${encodeURIComponent(formData.portfolio)}&coverLetter=${encodeURIComponent(formData.coverLetter)}&yourMessage=${encodeURIComponent(formData.yourMessage)}`,
+        "https://alpineprohealth.com/sharmi/apply_form.php",
         {
-          method: "GET",
+          method: "POST",
+          body: formDataToSend, 
         }
       );
-  
+
       if (response.ok) {
         setSuccessSubmitted(true);
         formRef.current.reset();
-  
         Swal.fire({
           icon: "success",
           title: "Form submitted successfully!",
@@ -133,7 +146,6 @@ function JobApplyModal() {
         });
       } else {
         console.error("Error submitting form");
-  
         Swal.fire({
           icon: "error",
           title: "Oops...",
@@ -142,7 +154,6 @@ function JobApplyModal() {
       }
     } catch (error) {
       console.error("Submission error", error);
-  
       Swal.fire({
         icon: "error",
         title: "Oops...",
@@ -152,7 +163,6 @@ function JobApplyModal() {
       setLoading(false);
     }
   };
-  
 
   const handleClose = () => {
     formRef?.current?.reset();
@@ -392,7 +402,9 @@ function JobApplyModal() {
                       type="file"
                       id="resume"
                       onChange={handleFileChange}
+                      accept=".jpg,.jpeg,.png"
                       className="hidden"
+                      required
                     />
                     <label
                       htmlFor="resume"
