@@ -50,8 +50,8 @@ function LayoutWithHeader() {
         description: "Welcome to Alpine Pro Health-Your Reliable Partner in Medical Coding Toward Innovative Solutions for Accurate Healthcare Management.",
       },
       "/contact": {
-        title: "Contact -Alpine Pro Health",
-        description: "Get in touch with Alpine Pro Health for any inquiries or support.",
+        title: "Contact Us - Alpine Pro Health",
+        description: "Get in touch with Alpine Pro Health for top healthcare solutions. Our experts are ready to assist with medical coding, RCM, and compliance. Contact us today!.",
       },
       "/services": {
         title: "Expert Medical Coding Services | IPDRG, OP, HCC, PQRS & More",
@@ -62,8 +62,8 @@ function LayoutWithHeader() {
         description: "Read about Alpine Pro Health's privacy policy and data protection practices.",
       },
       "/career": {
-        title: "Join Alpine Pro Health’s team to drive healthcare transformation. Improve coding accuracy, enhance revenue integrity, and impact patient outcomes globally.",
-        description: "Join our team! Explore career opportunities at Alpine Pro Health.",
+        title: "Career - Alpine Pro Health.",
+        description: "Join Alpine Pro Health’s team to drive healthcare transformation. Improve coding accuracy, enhance revenue integrity, and impact patient outcomes globally.",
       },
       "/career/content-writer": {
         title: "Content Writer Job - Alpine Pro Health",
@@ -78,7 +78,7 @@ function LayoutWithHeader() {
         description: "Explore inpatient coding with E&M CPT codes, evaluation management codes, CPT codes for inpatient hospital, DRG medical codes, and in-patient CPT insights.",
       },
       "/services/outpatient-medical-coding-services": {
-        title: "Expert Outpatient Coding Services for Accuracy | Alpine Pro Health",
+        title: "Expert Outpatient Coding Services | Alpine Pro Health",
         description: "Alpine Pro Health, offers expert outpatient coding services that prioritize accuracy and compliance, ensuring efficient revenue cycles and better healthcare.",
       },
       "/services/risk-adjustment": {
