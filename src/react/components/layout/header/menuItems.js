@@ -48,7 +48,6 @@ export const headerMenuItems = [
         text: "Inpatient Medical Coding Services",
         link: "/services/inpatient-medical-coding-services",
         // link: "services",
-
       },
       {
         text: "Outpatient Medical Coding Services",
@@ -116,15 +115,15 @@ export const headerMenuItems = [
     link: "blog",
     dropdownMenu: [
       { text: "Blog", link: "/blog" },
-      {
-        text: "Case Study",
-        // link: "/blog/the-ever-expanding-horizons-of-web-development",
-        link: "/",
-      },
-      {
-        text: "Infographics",
-        link: "/",
-      },
+      // {
+      //   text: "Case Study",
+      //   // link: "/blog/the-ever-expanding-horizons-of-web-development",
+      //   link: "/",
+      // },
+      // {
+      //   text: "Infographics",
+      //   link: "/",
+      // },
     ],
   },
   // {

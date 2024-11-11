@@ -7,10 +7,10 @@ import { clientsData } from "../../../data/clientsData";
 import Client from "./Client";
 
 // Import your images
-import image1 from "../../../public/assets/images/home/iso1.jpeg";
-import image2 from "../../../public/assets/images/home/iso2.jpeg";
-import image3 from "../../../public/assets/images/home/iso3.jpeg";
-import image4 from "../../../public/assets/images/home/hippa.jpeg";
+import image1 from "../../../public/assets/images/home/iso1_1.jpeg";
+import image2 from "../../../public/assets/images/home/iso2_2.jpeg";
+import image3 from "../../../public/assets/images/home/iso3_3.jpeg";
+import image4 from "../../../public/assets/images/home/hippa_2.jpeg";
 
 const ClientsSection = () => {
   return (
@@ -109,7 +109,7 @@ const ClientsSection = () => {
           src={image4}
           alt="Client Logo 4"
           className="rounded-full w-20 h-20 sm:w-24 sm:h-24 md:w-30 md:h-30 object-cover"
-          style={{ width: "100px", height: "100px", overflow: "visible" }}
+          style={{ width: "200px", height: "100px", overflow: "visible" }}
         />
       </div>
 
