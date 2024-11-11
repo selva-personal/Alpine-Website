@@ -11,6 +11,8 @@ import { FaRegPaperPlane } from "react-icons/fa";
 import { AiOutlineCloudUpload } from "react-icons/ai";
 import ThumbsUp from "../../public/assets/images/career/thumbs-up.png";
 import Swal from "sweetalert2";
+import { BsFileEarmarkFill } from "react-icons/bs";
+
 function HireModal() {
   // const budgetOptions = [
   //   { value: "just got started", label: "Just got started" },
@@ -79,6 +81,34 @@ function HireModal() {
       ...formData,
       businessClassification: updatedClassifications,
     });
+  };
+
+  const handleFileChange = (e) => {
+    const uploadedFile = e.target.files[0];
+    if (uploadedFile) {
+      const allowedTypes = ["image/png", "image/jpeg", "application/pdf"];
+      const maxSize = 5 * 1024 * 1024;
+
+      if (uploadedFile.size > maxSize) {
+        Swal.fire({
+          icon: "error",
+          title: "File size too large",
+          text: "Please upload a file smaller than 5MB.",
+        });
+        return;
+      }
+
+      if (!allowedTypes.includes(uploadedFile.type)) {
+        Swal.fire({
+          icon: "error",
+          title: "Invalid file type",
+          text: "Only images (PNG, JPG) and PDF files are allowed.",
+        });
+        return;
+      }
+
+      setFile(uploadedFile);
+    }
   };
 
   const handleSubmit = async (e) => {
@@ -331,24 +361,39 @@ function HireModal() {
                   </label>
                   <div className="flex items-center gap-4">
                     <input
+                      htmlFor="resume"
                       type="file"
-                      id="file"
-                      onChange={(e) => setFile(e.target.files[0])}
+                      id="resume"
+                      onChange={handleFileChange}
+                      accept=".jpg,.jpeg,.png,.pdf"
                       className="hidden"
+                      required
                     />
                     <label
-                      htmlFor="file"
+                      htmlFor="resume"
                       className="flex items-center cursor-pointer bg-gray-100 p-3 rounded-lg border border-gray-300"
                     >
-                      <AiOutlineCloudUpload className="mr-2 text-xl" />
-                      {file ? file.name : "Upload File"}
+                      <BsFileEarmarkFill className="mr-2 text-primary" />
+                      Upload Resume
                     </label>
-                    {previewImg && (
-                      <img
-                        src={previewImg}
-                        alt="preview"
-                        className="w-20 h-auto"
-                      />
+
+                    {file && (
+                      <div className="mt-2">
+                        {file.type === "application/pdf" ? (
+                          <div className="flex items-center space-x-2">
+                            <AiOutlineCloudUpload className="text-primary text-2xl" />
+                            <span className="text-sm text-gray-700">
+                              {file.name} (PDF)
+                            </span>
+                          </div>
+                        ) : (
+                          <img
+                            src={previewImg}
+                            alt="File Preview"
+                            className="w-32 h-32 object-cover rounded-lg"
+                          />
+                        )}
+                      </div>
                     )}
                   </div>
                 </div>

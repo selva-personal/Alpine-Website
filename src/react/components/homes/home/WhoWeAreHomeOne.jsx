@@ -8,10 +8,12 @@ import Title from "../../common/Title";
 
 import { whoWeAreData } from "../../../data/whoWeAreData.js";
 import { useState } from "react";
+import { useModal } from "../../../context/ModalContext"; 
+
 
 const WhoWeAreHomeOne = () => {
   const [openAccordion, setOpenAccordion] = useState(0);
-
+  const { setIsModalOpen } = useModal();
   const toggleAccordion = (index) => {
     if (openAccordion === index) {
       return setOpenAccordion(null);
@@ -82,7 +84,7 @@ const WhoWeAreHomeOne = () => {
               <div className="flex sm:items-center flex-col sm:flex-row gap-6 mt-12">
                 <button
                   className="btn btn-secondary"
-                  onClick={() => {}}
+                  onClick={() => setIsModalOpen(true)}
                 >
                   GET QUOTATION
                 </button>

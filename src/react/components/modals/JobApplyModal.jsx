@@ -83,7 +83,10 @@ function JobApplyModal() {
   const handleFileChange = (e) => {
     const uploadedFile = e.target.files[0];
     if (uploadedFile) {
-      if (uploadedFile.size > 5 * 1024 * 1024) {
+      const allowedTypes = ["image/png", "image/jpeg", "application/pdf"];
+      const maxSize = 5 * 1024 * 1024;
+
+      if (uploadedFile.size > maxSize) {
         Swal.fire({
           icon: "error",
           title: "File size too large",
@@ -91,14 +94,16 @@ function JobApplyModal() {
         });
         return;
       }
-      if (!["image/png", "image/jpeg"].includes(uploadedFile.type)) {
+
+      if (!allowedTypes.includes(uploadedFile.type)) {
         Swal.fire({
           icon: "error",
           title: "Invalid file type",
-          text: "Only images (PNG, JPG) are allowed.",
+          text: "Only images (PNG, JPG) and PDF files are allowed.",
         });
         return;
       }
+
       setFile(uploadedFile);
     }
   };
@@ -124,7 +129,7 @@ function JobApplyModal() {
     formDataToSend.append("yourMessage", formData.yourMessage);
 
     if (file) {
-      formDataToSend.append("resume", file); 
+      formDataToSend.append("resume", file);
     }
 
     try {
@@ -132,7 +137,7 @@ function JobApplyModal() {
         "https://alpineprohealth.com/sharmi/apply_form.php",
         {
           method: "POST",
-          body: formDataToSend, 
+          body: formDataToSend,
         }
       );
 
@@ -346,7 +351,7 @@ function JobApplyModal() {
                     />
                   </div>
 
-                  <div className="">
+                  {/* <div className="">
                     <h3 className="mb-2 text-sm font-medium">
                       Skills <span className="text-red-500">*</span>
                     </h3>
@@ -359,7 +364,7 @@ function JobApplyModal() {
                       className="z-0"
                       required
                     />
-                  </div>
+                  </div> */}
                   <div className="">
                     <Input
                       type="text"
@@ -402,7 +407,7 @@ function JobApplyModal() {
                       type="file"
                       id="resume"
                       onChange={handleFileChange}
-                      accept=".jpg,.jpeg,.png"
+                      accept=".jpg,.jpeg,.png,.pdf"
                       className="hidden"
                       required
                     />
@@ -413,13 +418,23 @@ function JobApplyModal() {
                       <BsFileEarmarkFill className="mr-2 text-primary" />
                       Upload Resume
                     </label>
-                    {previewImg && (
+
+                    {file && (
                       <div className="mt-2">
-                        <img
-                          src={previewImg}
-                          alt="File Preview"
-                          className="w-32 h-32 object-cover rounded-lg"
-                        />
+                        {file.type === "application/pdf" ? (
+                          <div className="flex items-center space-x-2">
+                            <AiOutlineCloudUpload className="text-primary text-2xl" />
+                            <span className="text-sm text-gray-700">
+                              {file.name} (PDF)
+                            </span>
+                          </div>
+                        ) : (
+                          <img
+                            src={previewImg}
+                            alt="File Preview"
+                            className="w-32 h-32 object-cover rounded-lg"
+                          />
+                        )}
                       </div>
                     )}
                   </div>
@@ -433,12 +448,12 @@ function JobApplyModal() {
                     <button
                       type="submit"
                       className={twMerge(
-                        "w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 text-base font-medium text-white sm:w-auto sm:text-sm",
+                        "w-full inline-flex justify-center rounded-md border border-transparent shadow-sm px-4 py-2 text-base font-medium text-white sm:w-auto sm:text-sm cursor-pointer",
                         disabled
                           ? "bg-gray-400"
                           : "bg-primary hover:bg-indigo-600"
                       )}
-                      disabled={disabled}
+                      // disabled={disabled}
                     >
                       Submit
                     </button>
