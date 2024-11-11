@@ -123,7 +123,7 @@ function HireModal() {
 
     try {
       const response = await fetch(
-        "https://jsonplaceholder.typicode.com/posts",
+        "https://alpineprohealth.com/sharmi/get_quotation.php",
         {
           method: "POST",
           body: data,
