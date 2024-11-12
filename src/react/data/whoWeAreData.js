@@ -8,12 +8,12 @@ export const whoWeAreData = {
     { 
       title: 'Proven Track Record',
       description:
-        'At AlpineProHealth, valid coding and effective revenue cycle management bring down the rate of denials for claims, and this has earned us recognition for excellence in the industry.',
+        'At Alpine Pro Health, valid coding and effective revenue cycle management bring down the rate of denials for claims, and this has earned us recognition for excellence in the industry.',
     },
     {
       title: 'Our Mission',
       description:
-        `AlpineProHealth's mission is to change health care through high end coding to simplify provider documentation and assist providers in achieving their financial goals.`,
+        `Alpine Pro Health's mission is to change health care through high end coding to simplify provider documentation and assist providers in achieving their financial goals.`,
     },
     {
       title: 'Our Vision',

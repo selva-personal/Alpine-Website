@@ -26,7 +26,7 @@ const WhoWeAreHomeOne = () => {
       <div className="container">
         <Title
           subTitle="WHO WE ARE"
-          title="We Are Proud of our accurate medical coding solutions."
+          title="We Are Proud Of Our Skilled Medical Coding Professionals."
           primary={true}
           titleBlack={false}
           classNames="justify-start"

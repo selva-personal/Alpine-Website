@@ -28,7 +28,7 @@ const SubService = ({ item }) => {
         <div className="absolute inset-0 bg-gradient rounded-xl text-white px-6 py-8 border-solid border border-primary flex flex-col justify-between scale-0 opacity-0 invisible group-hover:opacity-100 group-hover:scale-100 group-hover:visible transition-all duration-500">
           {/* Sub-Service Description */}
           <p className="flex justify-center items-center h-full text-center">
-            <span style={{ fontSize: '30px', display: 'inline-block', color:"#3f3030" }}>
+            <span style={{ fontSize: '23px', display: 'inline-block', color:"#3f3030" }}>
               {item?.title || ''}
             </span> {/* Fallback description */}
           </p>

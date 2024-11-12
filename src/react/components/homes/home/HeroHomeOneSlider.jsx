@@ -46,18 +46,22 @@ const HeroHomeOneSlider = () => {
         ))}
       </ul>
 
-      <button
-        className="absolute left-10 top-1/2 -translate-y-1/2 z-[200] w-14 h-12 bg-transparent lg:grid hidden place-items-center text-2xl text-white border border-solid border-white rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-500 hover:bg-primary hover:border-primary"
-        onClick={() => heroSwiperRef.current?.slidePrev()}
-      >
-        <BsChevronLeft />
-      </button>
-      <button
-        className="absolute right-10 top-1/2 -translate-y-1/2 z-[200] w-14 h-12 bg-transparent lg:grid hidden place-items-center text-2xl text-white border border-solid border-white rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-500 hover:bg-primary hover:border-primary"
-        onClick={() => heroSwiperRef.current?.slideNext()}
-      >
-        <BsChevronRight />
-      </button>
+      {heroSliderData.length > 1 && (
+        <>
+          <button
+            className="absolute left-10 top-1/2 -translate-y-1/2 z-[200] w-14 h-12 bg-transparent lg:grid hidden place-items-center text-2xl text-white border border-solid border-white rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-500 hover:bg-primary hover:border-primary"
+            onClick={() => heroSwiperRef.current?.slidePrev()}
+          >
+            <BsChevronLeft />
+          </button>
+          <button
+            className="absolute right-10 top-1/2 -translate-y-1/2 z-[200] w-14 h-12 bg-transparent lg:grid hidden place-items-center text-2xl text-white border border-solid border-white rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-500 hover:bg-primary hover:border-primary"
+            onClick={() => heroSwiperRef.current?.slideNext()}
+          >
+            <BsChevronRight />
+          </button>
+        </>
+      )}
     </Swiper>
   );
 };

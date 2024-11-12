@@ -23,7 +23,7 @@ const SubServices = ({
         {/* DescriptIon */}
 
         {/* SUB SERVICES */}
-        <motion.div layout className="grid lg:grid-cols-4 sm:grid-cols-2 lg:gap-10 gap-5 my-12">
+        <motion.div layout className="grid lg:grid-cols-5 sm:grid-cols-2 lg:gap-10 gap-5 my-12">
           <AnimatePresence>
             {filteredServiceData.map((detail, i) => (
               <SubService item={detail} key={i} />
