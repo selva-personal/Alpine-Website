@@ -7,9 +7,9 @@ import { clientsData } from "../../../data/clientsData";
 import Client from "./Client";
 
 // Import your images
-import image1 from "../../../public/assets/images/home/iso1_1.jpeg";
-import image2 from "../../../public/assets/images/home/iso2_2.jpeg";
-import image3 from "../../../public/assets/images/home/iso3_3.jpeg";
+import image1 from "../../../public/assets/images/home/ISO9001.png";
+import image2 from "../../../public/assets/images/home/ISO-20000-1-2018.png";
+import image3 from "../../../public/assets/images/home/ISO-27001_2022.png";
 import image4 from "../../../public/assets/images/home/hippa_2.jpeg";
 
 const ClientsSection = () => {
