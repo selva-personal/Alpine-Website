@@ -10,8 +10,8 @@ const ContactInfo = () => {
     contactPhone: '+91 8519899754',
     contactPhone2: '+1(914)-292-9596',
     contactEmail: 'info@alpineprohealth.com',
-    contactAddress: '97, 98, 1st floor, Jawaharlal Nehru Rd, Ashok Nagar, Kasi Estate, West Jafferkhanpet, Chennai, Tamil Nadu, 600083',
-    contactAddress2: 'No.81/81, 1st Floor, Vellalar St, Mohanram Nagar, Mogappair West, Mogappair, Chennai, Tamil Nadu 600037, India',
+    contactAddress: '97, 98, Level 1, Magna Square, Jawaharlal Nehru Rd, Ashok Nagar, Chennai, Tamil Nadu, 600083',
+    contactAddress2: 'No.81/81, Level 1, Vellalar St, Mogappair West, Chennai, Tamil Nadu 600037, India',
   };
 
   const socialLinks = [

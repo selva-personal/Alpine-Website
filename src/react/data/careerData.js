@@ -301,7 +301,7 @@ export const careerData = {
       workingDay: 'Monday - Friday',
       workingHours: '9:00a.m. - 6:00 p.m.',
       experience: '2 to 3',
-      officeLocation: '97, 98, 1st floor, Jawaharlal Nehru Rd, Ashok Nagar, Kasi Estate, West Jafferkhanpet, Chennai, Tamil Nadu, 600083',
+      officeLocation: '97, 98, Level 1, Magna Square, Jawaharlal Nehru Rd, Ashok Nagar, Chennai, Tamil Nadu, 600083',
     },
   ],
   benefits: [
