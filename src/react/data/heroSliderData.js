@@ -13,7 +13,7 @@ export const heroSliderData = [
   sliderTag: 'Solutions, Simplified through insights',
   sliderTitle: 'Optimize Care with Precision Coding',
   sliderDescription:
-    'Enhancing Healthcare Accuracy and Efficiency...',
+    'Enhancing Healthcare Accuracy and Efficiency with Advanced Medical Coding Solutions',
 },
   /*
   {

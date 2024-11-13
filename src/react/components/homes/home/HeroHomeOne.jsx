@@ -69,7 +69,7 @@ export const HeroHomeOne = ({ slider }) => {
                 opacity: isInView ? 1 : 0,
                 transition: "all 0.9s cubic-bezier(0.17, 0.55, 0.55, 1) 0.5s",
               }}
-              className="lg:text-6xl text-4xl font-bold lg:leading-[70px] flex gap-3"
+              className="lg:text-5xl text-4xl font-bold lg:leading-[70px] flex gap-3"
             >
               {slider?.sliderTitle}
             </h1>
