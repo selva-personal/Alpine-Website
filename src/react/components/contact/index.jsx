@@ -35,16 +35,22 @@ const Contact = () => {
 
         {/* GOOGLE MAPS */}
         <div className="pt-20 -mb-14">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.5075484029953!2d80.21120111482227!3d13.03023999082201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5267f82871dbf3%3A0x36bfb2c3fb36e5bb!2s97%2C%2098%2C%201st%20floor%2C%20Jawaharlal%20Nehru%20Rd%2C%20Ashok%20Nagar%2C%20Kasi%20Estate%2C%20West%20Jafferkhanpet%2C%20Chennai%2C%20Tamil%20Nadu%20600083!5e0!3m2!1sen!2sin!4v1709527044371!5m2!1sen!2sin"
-            width="1000"
-            height="600"
-            style={{ border: 0 }}
-            allowFullScreen=""
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            className="w-full"
-          ></iframe>
+          <a
+            href="https://www.google.com/maps/place/Alpine+Pro+Health+LLP/@13.0302033,80.211197,17.1z/data=!4m6!3m5!1s0x3a5263f35905838b:0xb8240d5cf9cba5c7!8m2!3d13.029968!4d80.208704!16s%2Fg%2F11k56k79bm?hl=en&entry=ttu&g_ep=EgoyMDI0MTExMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.5075484029953!2d80.211197!3d13.0302033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5263f35905838b%3A0xb8240d5cf9cba5c7!2sAlpine%20Pro%20Health%20LLP!5e0!3m2!1sen!2sin!4v1709527044371!5m2!1sen!2sin"
+              width="1000"
+              height="600"
+              style={{ border: 0 }}
+              allowFullScreen=""
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="w-full"
+            ></iframe>
+          </a>
         </div>
       </div>
     </div>

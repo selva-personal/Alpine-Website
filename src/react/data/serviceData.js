@@ -68,7 +68,7 @@ export const servicesData = [
     serviceName: 'Inpatient Medical Coding Services',
     serviceImage: WebsiteImgae,
     serviceDescription:
-      'Inpatient Medical Coding Services provide for accurate classification of diagnoses and procedures on hospitalized patients. These services ensure that medical records are transformed into standardized codes, which again help with appropriate billing, regulatory compliance, and efficient revenue cycle management. Accurate inpatient coding boosts reimbursement, reduces mistakes, and, in turn, increases better and easier core operations within the hospitals, something absolutely necessary for healthcare providers.',
+      'Inpatient Coding Services provide for accurate classification of diagnoses and procedures on hospitalized patients. These services ensure that medical records are transformed into standardized codes, which again help with appropriate billing, regulatory compliance, and efficient revenue cycle management. Accurate inpatient coding boosts reimbursement, reduces mistakes, and, in turn, increases better and easier core operations within the hospitals, something absolutely necessary for healthcare providers.',
     serviceCategory: 'Inpatient Medical Coding Services',
     subServices: [
       {
@@ -172,7 +172,7 @@ export const servicesData = [
     serviceName: 'Outpatient Medical Coding Services',
     serviceImage: SoftwareImgae,
     serviceDescription:
-      'Medical coding services for outpatient facilities have helped to keep diagnoses and procedures in order for those patients who do not need to be confined within the walls of a hospital. These services keep the medical billing process accurate, ensure that all regulations are followed, and hasten the revenue cycles. Outpatient coding transforms medical information into the essential code facilitating increased reimbursement and lesser errors for good financial health of any medical facility.',
+      'Coding services for outpatient facilities have helped to keep diagnoses and procedures in order for those patients who do not need to be confined within the walls of a hospital. These services keep the medical billing process accurate, ensure that all regulations are followed, and hasten the revenue cycles. Outpatient coding transforms medical information into the essential code facilitating increased reimbursement and lesser errors for good financial health of any medical facility.',
     serviceCategory: 'Outpatient Medical Coding Services',
     subServices: [
       {
@@ -297,7 +297,7 @@ export const servicesData = [
     serviceName: 'Risk Adjustment',
     serviceImage: GameImgae,
     serviceDescription:
-      'The work of Risk Adjustment Coding is to ensure that providers get appropriate compensation by applying payment adjustments due to the complexity and chronic condition of the patients. It aids in enhancing care management, supports value-based care models, and aids in the identification of high-risk patients. Accurate coding will bring proper reimbursement, hence improves patient outcomes, following all standards of health compliance. This serves as one of the prime elements for effective revenue cycle management.',
+      'The work of Risk Adjustment Coding or HCC coding is to ensure that providers get appropriate compensation by applying payment adjustments due to the complexity and chronic condition of the patients. It aids in enhancing care management, supports value-based care models, and aids in the identification of high-risk patients. Accurate coding will bring proper reimbursement, hence improves patient outcomes, following all standards of health compliance. This serves as one of the prime elements for effective revenue cycle management.',
     serviceCategory: 'Risk Adjustment',
     subServices: [
       {
@@ -521,7 +521,7 @@ export const servicesData = [
     serviceName: 'Revenue Cycle Management',
     serviceImage: DigitalAgencyImage,
     serviceDescription:
-      "At Alpine Pro Health, we enhance Revenue Cycle Management (RCM) through a streamlined process led by our efficient coders. Our services include appointment scheduling, patient registration, and thorough eligibility verification. We conduct utilization reviews and manage referrals and authorizations, ensuring accurate coding and billing. Charge posting, claim submissions, and clearing house denials are handled meticulously. Our denial management, secondary filing, and accounts receivable processes, combined with effective patient billing and collections, ensure optimal revenue flow in today's complex healthcare landscape.",
+      "At Alpine Pro Health, we enhance Revenue Cycle Management (RCM) through a streamlined process led by our efficient coders. Our RCM services include appointment scheduling, patient registration, and thorough eligibility verification. We conduct utilization reviews and manage referrals and authorizations, ensuring accurate RCM coding. Charge posting, claim submissions, and clearing house denials are handled meticulously. Our denial management, secondary filing, and accounts receivable processes, combined with effective patient billing and collections, ensure optimal revenue flow in today's complex healthcare landscape.",
       serviceCategory: 'Revenue Cycle Management',
     subServices: [
       // {

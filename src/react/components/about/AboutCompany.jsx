@@ -60,7 +60,7 @@ const AboutCompany = () => {
                       <point.icon />
                     </span>
                     <div>
-                      <h5 className="text-1xl" style={{fontSize:"22px" ,color:"rgb(247 147 61)"}}>{point.title}</h5>
+                      <h5 className="text-1xl" style={{fontSize:"21px" ,color:"rgb(247 147 61)"}}>{point.title}</h5>
                       <p className="text-lg text-gray-600">{point.description}</p>
                     </div>
                   </div>

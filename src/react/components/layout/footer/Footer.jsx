@@ -33,7 +33,7 @@ const Footer = () => {
   const addressDetails = [
     {
       branchName: "Phase 1",
-      text: "97, 98, Level 1, Magna Square, Jawaharlal Nehru Rd, Ashok Nagar, Chennai, Tamil Nadu, 600083",
+      text: "97, 98, Level 1, Magna Square, Jawaharlal Nehru Rd, Ashok Nagar, Chennai, Tamil Nadu, 600083, India",
       icon: FaMapMarkerAlt,
     },
     {

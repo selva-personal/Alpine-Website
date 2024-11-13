@@ -8,11 +8,11 @@ export const aboutUsData = {
   aboutTitle: 'About TechWizard.',
   aboutImage: [WhoWeAreImg1, WhoWeAreImg2],
   aboutDescription:
-    'Alpine Pro Health is a premier medical coding company of excellence and distinction in services to the US healthcare industry. It delivers high-quality medical coding and Revenue Cycle Management (RCM) solutions with accuracy and specificity for compliance services. To our clients, we promise precise coding practices and very tight turnaround times to ensure that the results are consistent at the top tier, creating financial integrity and operational efficiency.',
+    'Alpine Pro Health is a premier medical coding company of excellence and distinction in services to the US healthcare industry. It delivers high-quality medical coding services and Revenue Cycle Management (RCM) solutions with accuracy and specificity for compliance services. To our clients, we promise precise coding practices and very tight turnaround times to ensure that the results are consistent at the top tier, creating financial integrity and operational efficiency.',
   keyPoints: [
     {
       icon: BsPostcard,
-      title: 'International Projects',
+      title: 'International Initiatives',
       description: 'An innovative partnership fostering collaboration and continuous improvement.',
     },
     {

@@ -2,7 +2,7 @@ import { useLocation } from "react-router-dom";
 import { TabSlider } from "../TabSlider";
 import { AnimatePresence, motion } from "framer-motion";
 import SubService from "./SubService";
-import RCMGif from "../../public/assets/videos/RCM.gif";
+import RCMGif from "../../public/assets/videos/RCM_Resize.gif";
 
 const SubServices = ({
   filteredServiceData,
@@ -32,7 +32,7 @@ const SubServices = ({
             <img
               src={RCMGif}
               alt="Revenue Cycle Management"
-              className="w-full max-w-xl sm:w-11/12 h-auto sm:h-[250px] md:h-[350px] lg:h-[433px] object-cover"
+              className=""
             />
           </div>
         )}
