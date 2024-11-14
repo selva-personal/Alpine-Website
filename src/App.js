@@ -197,7 +197,7 @@ function LayoutWithHeader() {
             <SingleService singleServiceName={"physician-quality-reporting"} />
           }
         />
-        <Route path="/blog" element={<Navigate to="/" />} />
+        <Route path="/blog"  />
       </Routes>
       <ScrollToTop />
       <Footer />

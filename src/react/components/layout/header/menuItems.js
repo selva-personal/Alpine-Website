@@ -112,7 +112,7 @@ export const headerMenuItems = [
   */
   {
     text: "Resources",
-    link: "blog",
+    link: "https://alpineprohealth.com/blog/",
     dropdownMenu: [
       { text: "Blog", link: "https://alpineprohealth.com/blog/" },
       // {

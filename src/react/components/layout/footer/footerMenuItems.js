@@ -2,7 +2,7 @@ export const footerMenuItems = {
   companyLinks: [
     { text: 'About Us', href: '/about-us' },
     { text: 'Services', href: '/services' },
-    { text: 'Blog', href: '/blog' },
+    { text: 'Blog', href: 'https://alpineprohealth.com/blog/' },
     { text: 'Case Study', href: '/' },
     { text: 'Infographics', href: '/' },
     { text: 'Career', href: '/career' },

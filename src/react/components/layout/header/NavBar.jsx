@@ -29,22 +29,43 @@ const NavBar = ({ headerPrimary, setMenuOpen, menuOpen, pathname, sticky }) => {
             )}
             key={i}
           >
-            <Link
-              to={item.link !== '' ? `/${item?.link}` : '/'}
-              className="flex flex-col items-center whitespace-nowrap nav-link relative"
-            >
-              <span
-                className={twMerge(
-                  'flex items-center gap-1 font-medium hover:text-primary transition-all duration-500',
-                  item?.link === pathname.split('/').slice(1)[0] && 'text-primary'
-                )}
+            {item.link && item.link.startsWith('http') ? (
+              <a
+                href={item.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex flex-col items-center whitespace-nowrap nav-link relative"
               >
-                {item?.text}
-                {item?.dropdownMenu && (
-                  <FiChevronDown className="group-hover:rotate-120 transition-all duration-500" />
-                )}
-              </span>
-            </Link>
+                <span
+                  className={twMerge(
+                    'flex items-center gap-1 font-medium hover:text-primary transition-all duration-500',
+                    item.link === pathname.split('/').slice(1)[0] && 'text-primary'
+                  )}
+                >
+                  {item.text}
+                  {item?.dropdownMenu && (
+                    <FiChevronDown className="group-hover:rotate-120 transition-all duration-500" />
+                  )}
+                </span>
+              </a>
+            ) : (
+              <Link
+                to={item.link !== '' ? `/${item?.link}` : '/'}
+                className="flex flex-col items-center whitespace-nowrap nav-link relative"
+              >
+                <span
+                  className={twMerge(
+                    'flex items-center gap-1 font-medium hover:text-primary transition-all duration-500',
+                    item?.link === pathname.split('/').slice(1)[0] && 'text-primary'
+                  )}
+                >
+                  {item.text}
+                  {item?.dropdownMenu && (
+                    <FiChevronDown className="group-hover:rotate-120 transition-all duration-500" />
+                  )}
+                </span>
+              </Link>
+            )}
 
             {item.dropdownMenu && (
               // DROPDOWN MENUS
@@ -59,10 +80,9 @@ const NavBar = ({ headerPrimary, setMenuOpen, menuOpen, pathname, sticky }) => {
                     key={i}
                     className="text-black hover:text-primary transition-all duration-300 ease-in-out px-6 group/subDrop"
                   >
-                    <Link to={dropdownItem?.link} onClick={() => setMenuOpen(false)}>
+                    <a href={dropdownItem.link} target="_blank" rel="noopener noreferrer">
                       {dropdownItem?.text}
-                    </Link>
-
+                    </a>
                     {dropdownItem.dropdownSubMenu && (
                       // SUB DROPDOWN MENUS
                       <ul className="left-full lg:absolute lg:top-0 lg:h-fit h-0 bg-white text-black max-w-sm w-[250px] shadow-md drop-shadow-md flex flex-col gap-3 py-0 -translate-x-1/2 opacity-0 invisible group-hover/subDrop:-translate-x-0 group-hover/subDrop:opacity-100 group-hover/subDrop:visible group-hover/subDrop:h-fit group-hover/subDrop:py-6 transition-all duration-300 z-10">

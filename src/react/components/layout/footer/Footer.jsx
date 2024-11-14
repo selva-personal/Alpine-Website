@@ -62,125 +62,123 @@ const Footer = () => {
   ];
 
   return (
-    <>
     <footer className={`text-white font-extralight footer`} style={{ fontFamily: "sans-serif" }}>
-  <div className="container py-14">
-    {/* Main flex container for footer sections */}
-    <div className="flex flex-col sm:flex-row justify-between items-start flex-nowrap w-full gap-12">
-      {/* About Us Section */}
-      <div className="flex-1 min-w-[200px]">
-        <img
-          src={Logo}
-          alt="Logo"
-          className="w-48 mb-3"
-          width={200}
-          height={100}
-        />
-        <p className="sm:text-lg">
-          Alpine Pro Health is a highly experienced provider of Revenue Cycle
-          Management processes and analytics solutions in the healthcare industry.
-        </p>
+      <div className="container py-14">
+        
+        <div className="flex flex-col sm:flex-row justify-between items-start flex-nowrap w-full gap-12">
+        
+          <div className="flex-1 min-w-[200px]">
+            <img src={Logo} alt="Logo" className="w-48 mb-3" width={200} height={100} />
+            <p className="sm:text-lg">
+              Alpine Pro Health is a highly experienced provider of Revenue Cycle
+              Management processes and analytics solutions in the healthcare industry.
+            </p>
 
-        {/* Social Media Icons */}
-        <ul className="flex items-center gap-5 mt-6">
-          {socialLinks.map((link, i) => (
-            <SocialButton
-              key={i}
-              icon={link?.icon}
-              href={link?.href}
-              name={link?.name}
-              classNames={link?.classNames}
-            />
-          ))}
-        </ul>
-      </div>
-      {/* About Us */}
+            <ul className="flex items-center gap-5 mt-6">
+              {socialLinks.map((link, i) => (
+                <SocialButton
+                  key={i}
+                  icon={link?.icon}
+                  href={link?.href}
+                  name={link?.name}
+                  classNames={link?.classNames}
+                />
+              ))}
+            </ul>
+          </div>
 
-      {/* Useful Links Section */}
-      <div className="flex-1 min-w-[200px]">
-        <h5 className="text-2xl mb-[22px] bottom-0 border-b-2 border-solid pb-1 w-fit font-light">
-          Useful Links
-        </h5>
-        <ul className="list-disc list-inside sm:text-lg footer-nav-list">
-          {footerMenuItems.companyLinks?.map((link, index) => (
-            <li key={index}>
-              <Link to={link.href}>{link.text}</Link>
-            </li>
-          ))}
-        </ul>
-      </div>
-      {/* Useful Links */}
+          <div className="flex-1 min-w-[200px]">
+            <h5 className="text-2xl mb-[22px] bottom-0 border-b-2 border-solid pb-1 w-fit font-light">
+              Useful Links
+            </h5>
+            <ul className="list-disc list-inside sm:text-lg footer-nav-list">
+              {footerMenuItems.companyLinks?.map((link, index) => (
+                <li key={index}>
+                  {link.href.startsWith('http') ? (
+                    
+                    <a href={link.href} target="_blank" rel="noopener noreferrer" className="text-white hover:text-primary">
+                      {link.text}
+                    </a>
+                  ) : (
+                    <Link to={link.href} className="text-white hover:text-primary">
+                      {link.text}
+                    </Link>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+          {/* Useful Links */}
 
-      {/* Address Section */}
-      <div className="flex-1 min-w-[200px]">
-        <h5 className="text-2xl mb-[22px] bottom-0 border-b-2 border-solid pb-1 w-fit font-light">
-          Where Are We
-        </h5>
-        <div className="sm:text-lg space-y-3">
-          {addressDetails.map((line, index) => (
-            <div key={index} className="flex flex-col gap-2">
-              {/* Display the branch name */}
-              {line.branchName && <h3 className="font-semibold">{line.branchName}</h3>}
-              <div className="flex gap-2">
-                {/* Display the icon if available */}
-                {line?.icon && (
-                  <span>
-                    <line.icon className="text-3xl" />
-                  </span>
-                )}
-                {/* Render the address text with or without href */}
-                {line?.href ? (
-                  <a href={line.href} className="text-white-500" style={{ cursor: "default" }}>
+          {/* Address Section */}
+          <div className="flex-1 min-w-[200px]">
+            <h5 className="text-2xl mb-[22px] bottom-0 border-b-2 border-solid pb-1 w-fit font-light">
+              Where Are We
+            </h5>
+            <div className="sm:text-lg space-y-3">
+              {addressDetails.map((line, index) => (
+                <div key={index} className="flex flex-col gap-2">
+                  {/* Display the branch name */}
+                  {line.branchName && <h3 className="font-semibold">{line.branchName}</h3>}
+                  <div className="flex gap-2">
+                    {/* Display the icon if available */}
+                    {line?.icon && (
+                      <span>
+                        <line.icon className="text-3xl" />
+                      </span>
+                    )}
+                    {/* Render the address text with or without href */}
+                    {line?.href ? (
+                      <a href={line.href} className="text-white-500" style={{ cursor: "default" }}>
+                        <p>{line.text}</p>
+                      </a>
+                    ) : (
+                      <p>{line.text}</p>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+          {/* Address */}
+
+          {/* Support Section */}
+          <div className="flex-1 min-w-[200px]">
+            <h5 className="text-2xl mb-[22px] bottom-0 border-b-2 border-solid pb-1 w-fit font-light">
+              Contact
+            </h5>
+            <div className="sm:text-lg space-y-3">
+              {ContactDetails.map((line, index) => (
+                <div key={index} className="flex gap-2">
+                  {/* Display the icon if available */}
+                  {line?.icon && (
+                    <span>
+                      <line.icon className="text-3xl" />
+                    </span>
+                  )}
+                  {/* Render the address text with or without href */}
+                  {line?.href ? (
+                    <a href={line.href} className="text-white-500" style={{ cursor: "default" }}>
+                      <p>{line.text}</p>
+                    </a>
+                  ) : (
                     <p>{line.text}</p>
-                  </a>
-                ) : (
-                  <p>{line.text}</p>
-                )}
-              </div>
+                  )}
+                </div>
+              ))}
             </div>
-          ))}
+          </div>
+          {/* Support */}
         </div>
       </div>
-      {/* Address */}
 
-      {/* Support Section */}
-      <div className="flex-1 min-w-[200px]">
-        <h5 className="text-2xl mb-[22px] bottom-0 border-b-2 border-solid pb-1 w-fit font-light">
-          Contact
-        </h5>
-        <div className="sm:text-lg space-y-3">
-          {ContactDetails.map((line, index) => (
-            <div key={index} className="flex gap-2">
-              {/* Display the icon if available */}
-              {line?.icon && (
-                <span>
-                  <line.icon className="text-3xl" />
-                </span>
-              )}
-              {/* Render the address text with or without href */}
-              {line?.href ? (
-                <a href={line.href} className="text-white-500" style={{ cursor: "default" }}>
-                  <p>{line.text}</p>
-                </a>
-              ) : (
-                <p>{line.text}</p>
-              )}
-            </div>
-          ))}
-        </div>
+      {/* Copyright */}
+      <div className={`py-3 px-5 flex justify-center items-center container text-white text-center sm:text-lg border-t border-gray-500 border-solid`}>
+        <p>
+          <span className="font-serif">&copy;</span> {new Date().getFullYear()} by Alpine. All Rights Reserved.
+        </p>
       </div>
-      {/* Support */}
-    </div>
-  </div>
-
-  {/* Copyright */}
-  <div className={`py-3 px-5 flex justify-center items-center container text-white text-center sm:text-lg border-t border-gray-500 border-solid`}>
-    <p>
-      <span className="font-serif">&copy;</span> {new Date().getFullYear()} by Alpine. All Rights Reserved.
-    </p>
-  </div>
-</footer>
-    </>
+    </footer>
   );
 };
 
