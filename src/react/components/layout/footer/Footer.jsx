@@ -17,7 +17,7 @@ const Footer = () => {
       icon: <FaMapMarkerAlt />, // Add the icon here
     },
     {
-      href: "",
+      href: "https://www.instagram.com/alpine_pro_health/",
       name: "instagram",
       icon: <FaMapMarkerAlt />,
       classNames: "text-[#E4405F] hover:bg-[#E4405F]",
