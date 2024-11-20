@@ -20,7 +20,7 @@ const ContactInfo = () => {
       name: 'linkedin',
     },
     {
-      href: '',
+      href: 'https://www.instagram.com/alpine_pro_health/',
       name: 'instagram',
     },
     {
