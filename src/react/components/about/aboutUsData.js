@@ -26,13 +26,13 @@ export const aboutUsData = {
       aboutId: 102,
       aboutTitle: 'Our Mission',
       aboutDescription:
-        'Alpine Pro Health is committed to transforming healthcare by delivering superior medical coding solutions. We simplify documentation, support providers in reaching their financial goals, and ensure that patient care remains uncompromised.',
+        'Alpine Pro Health is committed to transforming healthcare by delivering superior medical coding solutions. We simplify documentation, support Physician in reaching their financial goals, and ensure that patient care remains uncompromised.',
     },
     {
       aboutId: 103,
       aboutTitle: 'Our Vision',
       aboutDescription:
-        'We aim to reduce administrative burdens for healthcare providers, enabling them to concentrate on delivering high-quality care. By pioneering innovative medical coding solutions and services, we strive to set new industry standards.',
+        'We aim to reduce administrative burdens for healthcare Physician, enabling them to concentrate on delivering high-quality care. By pioneering innovative medical coding solutions and services, we strive to set new industry standards.',
     },
   ],
 };

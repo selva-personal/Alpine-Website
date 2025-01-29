@@ -257,7 +257,7 @@ const Footer = () => {
               height={100}
             />
             <p className="text-lg font-semibold">
-              Alpine Pro Health is a highly experienced provider of Revenue
+              Alpine Pro Health is a highly experienced Physician of Revenue
               Cycle Management processes and analytics solutions in the
               healthcare industry.
             </p>

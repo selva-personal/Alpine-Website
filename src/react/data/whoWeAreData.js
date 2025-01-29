@@ -13,7 +13,7 @@ export const whoWeAreData = {
     {
       title: 'Our Mission',
       description:
-        `Alpine Pro Health's mission is to change health care through high end coding to simplify provider documentation and assist providers in achieving their financial goals.`,
+        `Alpine Pro Health's mission is to change health care through high end coding to simplify Physician documentation and assist Physician in achieving their financial goals.`,
     },
     {
       title: 'Our Vision',
